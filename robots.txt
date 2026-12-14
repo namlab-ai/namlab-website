@@ -1,0 +1,1 @@
+Sitemap: https://namlab-ai.github.io/namlab-website/sitemap.xml
