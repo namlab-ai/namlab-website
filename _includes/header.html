@@ -6,6 +6,14 @@
 {% assign jpg = "images/logo.jpg" | file_exists %}
 {% assign logo = svg | default: png | default: jpg | default: nil %}
 
+{% if page.url != "/" %}
+  {% assign nav_logo = "images/logo-nav.png" | file_exists %}
+  {% if nav_logo %}
+    {% assign logo = nav_logo %}
+    {% assign svg = nil %}
+  {% endif %}
+{% endif %}
+
 <header
   class="background"
   style="--image: url('{{ image | relative_url | uri_escape }}')"
