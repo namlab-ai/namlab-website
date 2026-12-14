@@ -1,14 +1,14 @@
 ---
-name: Jane Smith
+name: Nam Tuan Ly
 image: images/photo.jpg
 role: principal-investigator
-affiliation: University of Colorado
+affiliation: Tokyo Metropolitan University
 aliases:
   - J. Smith
   - J Smith
 links:
-  home-page: https://janesmith.com
-  orcid: 0000-0001-8713-9213
+  home-page: https://researchmap.jp/namly?lang=en
+  orcid: 0000-0002-0856-3196
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
