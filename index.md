@@ -4,7 +4,7 @@
 # Welcome to NamLab
 
 **NamLab (Applied Data Science & AI Research Laboratory)** is a research group in the
-Department of Tourism Science, Faculty of Urban Environmental Sciences,
+Faculty of Urban Environmental Sciences,
 Tokyo Metropolitan University (TMU).
 We develop AI methods (computer vision, document understanding, and large language models)
 and apply them to real-world data, with a particular focus on tourism.
