@@ -107,6 +107,18 @@ github:
   tooltip: GitHub
   link: https://github.com/$VALUE
 
+researchgate:
+  icon: fa-brands fa-researchgate
+  text: ResearchGate
+  tooltip: ResearchGate
+  link: https://www.researchgate.net/profile/$VALUE
+
+researchmap:
+  icon: fa-solid fa-address-card
+  text: researchmap
+  tooltip: researchmap
+  link: https://researchmap.jp/$VALUE?lang=en
+
 twitter:
   icon: fa-brands fa-twitter
   text: Twitter
