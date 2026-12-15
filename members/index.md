@@ -2,35 +2,27 @@
 title: Members
 nav:
   order: 3
-  tooltip: About our members
+  tooltip: Lab members and collaborators
 ---
 
-# {% include icon.html icon="fa-solid fa-users" %}Lab Members
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+# {% include icon.html icon="fa-solid fa-users" %}Members
 
 {% include section.html %}
-Principal Investigator
+
+## Principal Investigator
+
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
-PhD Student
-{% include list.html data="members" component="portrait" filter="role != 'principal-investigator'" %}
 
-{% include section.html background="images/background.jpg" dark=true %}
+## Undergraduate Students
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+{% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
 
 {% include section.html %}
 
-{% capture content %}
+## Collaborative Researchers
 
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
+- [Atsuhiro Takasu](https://www.nii.ac.jp/en/faculty/digital_content/takasu_atsuhiro/)
+- [Takaya Kawakatsu](https://researchmap.jp/t.kat)
+- [Masaki Nakagawa](https://researchmap.jp/read0008835)
+- [Cuong Tuan Nguyen](https://pami-lab.github.io/pi/)
+- [Thao Do](https://scholar.google.com/citations?user=_KJqjjYAAAAJ&hl=en)
