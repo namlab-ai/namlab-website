@@ -8,10 +8,9 @@ nav:
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
 NamLab develops AI and data science methods, such as computer vision, deep learning,
-and large language models, and applies them to real-world data.
-We work on three connected themes: **AI for Tourism**, **Document Analysis and Recognition**,
-and **AI for Education**.
-All three share one question: *how can AI read, understand, and make use of complex real-world data?*
+and large language models, and applies them to a wide range of real-world problems.
+Our main focus is on three themes: **AI for Tourism**, **Document AI**, and **AI for Education**.
+They share one question: *how can AI read, understand, and make use of complex real-world data?*
 
 {% include figure.html image="images/research/overview.svg" caption="Overview of NamLab research: real-world data, AI methods, and the three application areas." width="100%" %}
 
@@ -40,11 +39,12 @@ for example by easing congestion and by giving each traveler suggestions that fi
 
 {% include section.html %}
 
-## {% include icon.html icon="fa-solid fa-file-lines" %}Document Analysis and Recognition
+## {% include icon.html icon="fa-solid fa-file-lines" %}Document AI
 
 Much of the world's information is locked inside document images: handwritten notes, historical manuscripts,
 scanned reports, and tables.
-We build deep learning models that **read** these images, turn them into **structured data**,
+Our Document AI research covers document analysis, recognition, and understanding:
+we build deep learning models that **read** these images, turn them into **structured data**,
 and **answer questions** about them.
 
 {% include figure.html image="images/research/document-ai.svg" caption="Document AI pipeline: from a document image to recognized, structured content, and then to question answering." width="100%" %}
