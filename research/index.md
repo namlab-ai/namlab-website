@@ -9,33 +9,10 @@ nav:
 
 NamLab develops AI and data science methods, such as computer vision, deep learning,
 and large language models, and applies them to a wide range of real-world problems.
-Our main focus is on three themes: **AI for Tourism**, **Document AI**, and **AI for Education**.
+Our main focus is on three themes: **Document AI**, **AI for Tourism**, and **AI for Education**.
 They share one question: *how can AI read, understand, and make use of complex real-world data?*
 
 {% include figure.html image="images/research/overview.svg" caption="Overview of NamLab research: real-world data, AI methods, and the three application areas." width="100%" %}
-
-{% include section.html %}
-
-## {% include icon.html icon="fa-solid fa-map-location-dot" %}AI for Tourism
-
-We treat tourism as a phenomenon that can be understood through data.
-Tourism produces large amounts of data: people flows, accommodation records, social media posts, and photos.
-We analyze these data with data science and AI, and study ways to improve tourism,
-for example by easing congestion and by giving each traveler suggestions that fit them.
-
-{% include figure.html image="images/research/tourism.svg" caption="AI for Tourism: four types of tourism data and our four approaches." width="100%" %}
-
-**Example research topics**
-
-- **Tourism demand forecasting:** AI predicts *when, where, and how many* tourists will come,
-  using past visitor numbers, weather, holidays, and social media trends.
-  The forecasts help prepare staff and services, arrange accommodation and transport, and set prices.
-- **Tourism image and document analysis:** AI "looks at" photos and documents and reads their content automatically.
-  Examples include finding popular spots and scenic appeal in tourism photos on social media,
-  and translating old maps and historical documents of temples and museums into modern language.
-- **Recommendation and personalization:** suggesting destinations, hotels, and tour routes that suit each traveler,
-  like the "recommended for you" feature of Netflix or Amazon, but for tourism.
-  The data used include user preferences, travel history, and features of destinations.
 
 {% include section.html %}
 
@@ -77,11 +54,34 @@ and evaluation tasks at NTCIR-19 on scientific claim verification and agricultur
 
 {% include section.html %}
 
+## {% include icon.html icon="fa-solid fa-map-location-dot" %}AI for Tourism
+
+We treat tourism as a phenomenon that can be understood through data.
+Tourism produces large amounts of data: people flows, accommodation records, social media posts, and photos.
+We analyze these data with data science and AI, and study ways to improve tourism,
+for example by easing congestion and by giving each traveler suggestions that fit them.
+
+{% include figure.html image="images/research/tourism.svg" caption="AI for Tourism: four types of tourism data and our four approaches." width="100%" %}
+
+**Example research topics**
+
+- **Tourism demand forecasting:** AI predicts *when, where, and how many* tourists will come,
+  using past visitor numbers, weather, holidays, and social media trends.
+  The forecasts help prepare staff and services, arrange accommodation and transport, and set prices.
+- **Tourism image and document analysis:** AI "looks at" photos and documents and reads their content automatically.
+  Examples include finding popular spots and scenic appeal in tourism photos on social media,
+  and translating old maps and historical documents of temples and museums into modern language.
+- **Recommendation and personalization:** suggesting destinations, hotels, and tour routes that suit each traveler,
+  like the "recommended for you" feature of Netflix or Amazon, but for tourism.
+  The data used include user preferences, travel history, and features of destinations.
+
+{% include section.html %}
+
 ## {% include icon.html icon="fa-solid fa-pen-to-square" %}AI for Education
 
 Scoring handwritten answers takes teachers a great deal of time.
 We develop AI that **recognizes** students' handwritten answers and **supports scoring**,
-from very short answers to descriptive answers and geometric constructions,
+from very short answers to descriptive answers, math expressions, and geometric constructions,
 so that teachers can spend more time on teaching.
 
 {% include figure.html image="images/research/education.svg" caption="Automatic scoring pipeline: students write, AI recognizes and compares the answers, and teachers review the suggested scores." width="100%" %}
