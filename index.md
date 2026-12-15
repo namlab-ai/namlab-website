@@ -33,16 +33,6 @@ and apply them to real-world data, with a particular focus on tourism.
 ## Research Themes
 
 {% capture col1 %}
-### {% include icon.html icon="fa-solid fa-map-location-dot" %} AI for Tourism
-
-- Tourism demand forecasting from visitor numbers, weather, holidays, and social media trends
-- Analysis of tourism photos, social media posts, and historical documents
-- Personalized recommendation of destinations, hotels, and tour routes
-
-[Learn more →]({{ "research/#ai-for-tourism" | relative_url }})
-{% endcapture %}
-
-{% capture col2 %}
 ### {% include icon.html icon="fa-solid fa-file-lines" %} Document AI
 
 - Handwritten and historical text recognition (Japanese, kuzushiji, Nom)
@@ -52,11 +42,21 @@ and apply them to real-world data, with a particular focus on tourism.
 [Learn more →]({{ "research/#document-ai" | relative_url }})
 {% endcapture %}
 
+{% capture col2 %}
+### {% include icon.html icon="fa-solid fa-map-location-dot" %} AI for Tourism
+
+- Tourism demand forecasting from visitor numbers, weather, holidays, and social media trends
+- Analysis of tourism photos, social media posts, and historical documents
+- Personalized recommendation of destinations, hotels, and tour routes
+
+[Learn more →]({{ "research/#ai-for-tourism" | relative_url }})
+{% endcapture %}
+
 {% capture col3 %}
 ### {% include icon.html icon="fa-solid fa-pen-to-square" %} AI for Education
 
 - Automatic scoring of handwritten answers by answer similarity (few-/zero-shot)
-- Very short, descriptive, and geometric construction answers
+- Very short, descriptive, math, and geometric construction answers
 - Scoring support systems tested with real school data
 
 [Learn more →]({{ "research/#ai-for-education" | relative_url }})
