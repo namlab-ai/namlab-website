@@ -1,6 +1,6 @@
 ---
 name: Nam Tuan Ly
-image: images/photo.jpg
+image: images/avatar.svg
 role: principal-investigator
 affiliation: Tokyo Metropolitan University
 aliases:
