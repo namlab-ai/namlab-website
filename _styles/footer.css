@@ -21,4 +21,19 @@ footer .icon {
   font-size: var(--xl);
 }
 
+.footer-logo {
+  display: block;
+  line-height: 0;
+}
+
+.footer-logo img {
+  height: 60px;
+  width: auto;
+  transition: opacity var(--transition);
+}
+
+.footer-logo:hover img {
+  opacity: 0.85;
+}
+
 /*# sourceMappingURL=footer.css.map */
