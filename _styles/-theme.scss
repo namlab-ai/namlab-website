@@ -52,3 +52,14 @@
   --shadow: 0 0 10px 0 var(--overlay);
   --transition: 0.2s ease;
 }
+
+// base font size: all rem-based sizes (body, headings, menu) scale with this
+// browser default is 16px
+html {
+  font-size: 18px;
+}
+@media (max-width: 600px) {
+  html {
+    font-size: 17px;
+  }
+}
