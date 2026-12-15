@@ -1,7 +1,6 @@
 ---
 name: Shota Kabuki
 image: images/avatar.svg
-role: undergrad
-description: Undergraduate Student (B3)
+role: b3
 affiliation: Tokyo Metropolitan University
 ---

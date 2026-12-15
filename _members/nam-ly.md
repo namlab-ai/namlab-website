@@ -1,7 +1,8 @@
 ---
 name: Nam Tuan Ly
 image: images/avatar.svg
-role: principal-investigator
+role: pi
+description: Associate Professor
 affiliation: Tokyo Metropolitan University
 aliases:
   - Nam Tuan Ly
