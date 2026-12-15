@@ -56,7 +56,7 @@ and apply them to real-world data, with a particular focus on tourism.
 ### {% include icon.html icon="fa-solid fa-pen-to-square" %} AI for Education
 
 - Automatic scoring of handwritten answers by answer similarity (few-/zero-shot)
-- Very short, descriptive, math, and geometric construction answers
+- Very short, descriptive, and geometric construction answers
 - Scoring support systems tested with real school data
 
 [Learn more →]({{ "research/#ai-for-education" | relative_url }})
