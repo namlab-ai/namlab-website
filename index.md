@@ -1,81 +1,120 @@
 ---
 ---
 
-# Nam Lab's Website
+# Welcome to NamLab
 
-An engaging 1-3 sentence description of your lab.
+**NamLab (Applied Data Science & AI Research Laboratory)** is a research group in the
+Department of Tourism Science, Faculty of Urban Environmental Sciences,
+Tokyo Metropolitan University (TMU).
+We develop AI methods (computer vision, document understanding, and large language models)
+and apply them to real-world data, with a particular focus on tourism.
+
+{%
+  include button.html
+  link="research"
+  text="Our research"
+  icon="fa-solid fa-microscope"
+%}
+{%
+  include button.html
+  link="members"
+  text="Our members"
+  icon="fa-solid fa-users"
+%}
+{%
+  include button.html
+  link="contact"
+  text="Join us"
+  icon="fa-solid fa-envelope"
+%}
 
 {% include section.html %}
 
-## Highlights
+## Research Themes
 
-{% capture text %}
+{% capture col1 %}
+### {% include icon.html icon="fa-solid fa-map-location-dot" %} Tourism Data Science
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+- Computer vision for tourism image recognition, human mobility and crowd analysis
+- Tourism demand forecasting from mobility, weather, holiday, search-trend and social media data
+- Analysis of tourist behavior and emotions using multimodal data
+{% endcapture %}
+
+{% capture col2 %}
+### {% include icon.html icon="fa-solid fa-file-lines" %} Document AI
+
+- Document analysis and recognition (tables, text, mathematical expressions)
+- Document visual question answering
+- Document analysis of signage and menus for tourism
+{% endcapture %}
+
+{% capture col3 %}
+### {% include icon.html icon="fa-solid fa-pen-to-square" %} AI for Education
+
+- Automatic and semi-automatic scoring
+- Scoring support systems
+{% endcapture %}
+
+{% include cols.html col1=col1 col2=col2 col3=col3 %}
+
+**Keywords:** Data Science, AI, Machine Learning, Deep Learning, Computer Vision,
+Large Language Models, Document Analysis and Recognition, Tourism Informatics,
+Tourism Data Analysis, Time Series Forecasting
+
+{% include section.html %}
+
+## Principal Investigator
+
+{% capture col1 %}
+{% include portrait.html lookup="nam-ly" %}
+{% endcapture %}
+
+{% capture col2 %}
+**Nam Tuan Ly** is an Associate Professor at Tokyo Metropolitan University (since April 2026).
+Previously, he was an Assistant Professor at Tokyo University of Agriculture and Technology (TUAT, 2023–2026),
+a postdoctoral researcher at the National Institute of Informatics (NII, 2021–2023),
+and a visiting researcher at Concordia University, Canada (2019).
+He received his Ph.D. from TUAT in 2021 under the supervision of Prof. Masaki Nakagawa.
 
 {%
   include button.html
-  link="research"
-  text="See our publications"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
+  type="home-page"
+  link="https://namtuanly.github.io/"
 %}
-
+{%
+  include button.html
+  type="google-scholar"
+  link="https://scholar.google.com/citations?user=4n6BDKIAAAAJ"
+%}
+{%
+  include button.html
+  type="orcid"
+  link="https://orcid.org/0000-0002-0856-3196"
+%}
 {% endcapture %}
 
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="research"
-  title="Our Research"
-  text=text
-%}
+{% include cols.html col1=col1 col2=col2 %}
 
-{% capture text %}
+{% include section.html %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+## Funding
+
+- **JSPS KAKENHI Grant-in-Aid for Early-Career Scientists (2024–2027)** —
+  Structure-Focused Multi-task Learning Approach for Structural Pattern Recognition and Analysis (PI)
+- **ROIS NII Open Collaborative Research (2023, 2024)** (PI)
+
+{% include section.html background="images/background.jpg" dark=true %}
+
+## Join Us
+
+We welcome motivated students and researchers who are interested in AI, data science,
+and their applications to tourism and document understanding.
+If you are considering joining NamLab, please contact us by email in advance.
 
 {%
   include button.html
-  link="projects"
-  text="Browse our projects"
+  link="contact"
+  text="Contact us"
   icon="fa-solid fa-arrow-right"
   flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="projects"
-  title="Our Projects"
-  flip=true
-  style="bare"
-  text=text
-%}
-
-{% capture text %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-
-{%
-  include button.html
-  link="members"
-  text="Meet our members"
-  icon="fa-solid fa-arrow-right"
-  flip=true
-  style="bare"
-%}
-
-{% endcapture %}
-
-{%
-  include feature.html
-  image="images/photo.jpg"
-  link="members"
-  title="Our Members"
-  text=text
 %}
