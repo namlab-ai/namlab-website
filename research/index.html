@@ -466,8 +466,26 @@
     <h1 id="research">
 <i class="icon fa-solid fa-microscope"></i>Research</h1>
 
-<p>NamLab develops AI and data science methods, including computer vision, document understanding,
-and large language models, and applies them to real-world problems, with a particular focus on tourism.</p>
+<p>NamLab develops AI and data science methods, such as computer vision, deep learning,
+and large language models, and applies them to real-world data.
+We work on three connected themes: <strong>AI for Tourism</strong>, <strong>Document Analysis and Recognition</strong>,
+and <strong>AI for Education</strong>.
+All three share one question: <em>how can AI read, understand, and make use of complex real-world data?</em></p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Overview of NamLab research: real-world data, AI methods, and the three application areas.">
+    <img src="/namlab-website/images/research/overview.svg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="Overview of NamLab research: real-world data, AI methods, and the three application areas." loading="lazy" onerror="this.src = '/namlab-website/images/fallback.svg'; this.onerror = null;">
+  </a>
+  
+    <figcaption class="figure-caption">
+      Overview of NamLab research: real-world data, AI methods, and the three application areas.
+
+    </figcaption>
+  
+</figure>
   </section>
 
   
@@ -481,55 +499,160 @@ and large language models, and applies them to real-world problems, with a parti
   <size></size>
 -->
 
-<h2 id="research-themes">Research Themes</h2>
+<h2 id="ai-for-tourism">
+<i class="icon fa-solid fa-map-location-dot"></i>AI for Tourism</h2>
 
-<div class="themes">
-<div class="cols" style="--cols: 3">
+<p>We treat tourism as a phenomenon that can be understood through data.
+Tourism produces large amounts of data: people flows, accommodation records, social media posts, and photos.
+We analyze these data with data science and AI, and study ways to improve tourism,
+for example by easing congestion and by giving each traveler suggestions that fit them.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="AI for Tourism: four types of tourism data and our four approaches.">
+    <img src="/namlab-website/images/research/tourism.svg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="AI for Tourism: four types of tourism data and our four approaches." loading="lazy" onerror="this.src = '/namlab-website/images/fallback.svg'; this.onerror = null;">
+  </a>
   
-    
-    <div>
-<h3 id="-tourism-data-science">
-<i class="icon fa-solid fa-map-location-dot"></i> Tourism Data Science</h3>
+    <figcaption class="figure-caption">
+      AI for Tourism: four types of tourism data and our four approaches.
+
+    </figcaption>
+  
+</figure>
+
+<p><strong>Example research topics</strong></p>
 
 <ul>
   <li>
-<strong>Tourism image recognition and crowd analysis:</strong> computer vision for recognizing tourism images and understanding human mobility and congestion.</li>
+<strong>Tourism demand forecasting:</strong> AI predicts <em>when, where, and how many</em> tourists will come,
+using past visitor numbers, weather, holidays, and social media trends.
+The forecasts help prepare staff and services, arrange accommodation and transport, and set prices.</li>
   <li>
-<strong>Tourism demand forecasting:</strong> forecasting models using mobility data, weather, holidays, search trends, and social media data.</li>
+<strong>Tourism image and document analysis:</strong> AI “looks at” photos and documents and reads their content automatically.
+Examples include finding popular spots and scenic appeal in tourism photos on social media,
+and translating old maps and historical documents of temples and museums into modern language.</li>
   <li>
-<strong>Tourist behavior and emotion analysis:</strong> analysis of tourist behavior and emotions using multimodal data.</li>
+<strong>Recommendation and personalization:</strong> suggesting destinations, hotels, and tour routes that suit each traveler,
+like the “recommended for you” feature of Netflix or Amazon, but for tourism.
+The data used include user preferences, travel history, and features of destinations.</li>
 </ul>
-</div>
+  </section>
+
   
-    
-    <div>
-<h3 id="-document-ai">
-<i class="icon fa-solid fa-file-lines"></i> Document AI</h3>
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="document-analysis-and-recognition">
+<i class="icon fa-solid fa-file-lines"></i>Document Analysis and Recognition</h2>
+
+<p>Much of the world’s information is locked inside document images: handwritten notes, historical manuscripts,
+scanned reports, and tables.
+We build deep learning models that <strong>read</strong> these images, turn them into <strong>structured data</strong>,
+and <strong>answer questions</strong> about them.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Document AI pipeline: from a document image to recognized, structured content, and then to question answering.">
+    <img src="/namlab-website/images/research/document-ai.svg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="Document AI pipeline: from a document image to recognized, structured content, and then to question answering." loading="lazy" onerror="this.src = '/namlab-website/images/fallback.svg'; this.onerror = null;">
+  </a>
+  
+    <figcaption class="figure-caption">
+      Document AI pipeline: from a document image to recognized, structured content, and then to question answering.
+
+    </figcaption>
+  
+</figure>
+
+<p><strong>Handwritten and historical text recognition.</strong>
+Our models read whole handwritten text lines, especially in Japanese, without first cutting them into characters,
+using convolutional recurrent networks, attention, and self-attention
+(<a href="https://doi.org/10.1109/ICDAR.2017.357">ICDAR 2017</a>, <a href="https://doi.org/10.1109/ICFHR-2018.2018.00022">ICFHR 2018</a>,
+<a href="https://doi.org/10.1109/ICFHR2020.2020.00039">ICFHR 2020</a>, <a href="https://doi.org/10.1007/978-3-030-86549-8_13">ICDAR 2021</a>).
+We apply the same ideas to historical documents: deformed <em>kuzushiji</em> kana in Japanese classical books
+(<a href="https://doi.org/10.1587/transinf.2018EDP7361">IEICE Trans. 2019</a>, <a href="https://doi.org/10.1109/ICDAR.2019.00106">ICDAR 2019</a>,
+<a href="https://doi.org/10.1016/j.patrec.2020.05.026">Pattern Recognition Letters 2020</a>),
+and character-level annotation of historical Vietnamese Nom documents
+(<a href="https://doi.org/10.1007/978-3-032-36039-7_28">ICDAR 2026</a>).</p>
+
+<p><strong>Table recognition.</strong>
+Tables pack a lot of information into a small space, but their structure is hard for machines to recover.
+We developed end-to-end and multi-task models that predict the table structure and the content of every cell together
+(<a href="https://doi.org/10.5220/0011685000003417">VISIGRAPP 2023</a>, <a href="https://doi.org/10.5220/0011682600003411">ICPRAM 2023</a>,
+<a href="https://doi.org/10.1007/978-3-031-41679-8_2">ICDAR 2023</a>),
+and a benchmark dataset with a local-global hybrid model for tables in many languages
+(<a href="https://doi.org/10.1007/978-3-032-36023-6_36">ICDAR 2026</a>).</p>
+
+<p><strong>Question answering on documents.</strong>
+Once a table is recognized, users can ask questions about it in natural language.
+Our work covers question answering on business document images
+(<a href="https://doi.org/10.48550/arXiv.2303.14935">TabIQA</a>, <a href="https://doi.org/10.1109/WACV61041.2025.00857">WACV 2025</a>),
+reading maps and charts (<a href="https://doi.org/10.48550/arXiv.2611.38849">TerraArt</a>),
+and evaluation tasks at NTCIR-19 on scientific claim verification and agricultural table extraction.</p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<h2 id="ai-for-education">
+<i class="icon fa-solid fa-pen-to-square"></i>AI for Education</h2>
+
+<p>Scoring handwritten answers takes teachers a great deal of time.
+We develop AI that <strong>recognizes</strong> students’ handwritten answers and <strong>supports scoring</strong>,
+from very short answers to descriptive answers and geometric constructions,
+so that teachers can spend more time on teaching.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Automatic scoring pipeline: students write, AI recognizes and compares the answers, and teachers review the suggested scores.">
+    <img src="/namlab-website/images/research/education.svg" style="
+        width: 100%;
+        max-height: unset;
+      " alt="Automatic scoring pipeline: students write, AI recognizes and compares the answers, and teachers review the suggested scores." loading="lazy" onerror="this.src = '/namlab-website/images/fallback.svg'; this.onerror = null;">
+  </a>
+  
+    <figcaption class="figure-caption">
+      Automatic scoring pipeline: students write, AI recognizes and compares the answers, and teachers review the suggested scores.
+
+    </figcaption>
+  
+</figure>
 
 <ul>
   <li>
-<strong>Document analysis and recognition:</strong> recognition of tables, text, and mathematical expressions in document images.</li>
+<strong>Scoring by answer similarity.</strong> Instead of reading every answer one by one, our models measure how similar
+each answer is to model answers.
+This works even with few or no labeled examples: Siamese networks for few-shot scoring
+(<a href="https://doi.org/10.5220/0014630200004067">ICPRAM 2026</a>) and contrastive networks for zero-shot scoring
+(<a href="https://doi.org/10.1007/978-3-032-29760-0_15">AIED 2026</a>) of very short handwritten answers,
+and content-based similarity for descriptive answers (<a href="https://doi.org/10.1007/978-3-031-70536-6_16">ICDAR 2024</a>).</li>
   <li>
-<strong>Document visual question answering:</strong> answering questions about document images, including tables.</li>
+<strong>Real classroom data.</strong> We run scoring experiments on real handwritten answers
+(<a href="https://doi.org/10.1007/978-3-031-70442-0_1">DAS 2024</a>), study answers from Japanese elementary and junior high schools
+(<a href="https://doi.org/10.1007/978-3-032-04627-7_16">ICDAR 2025</a>), and score answers written with an electronic drawing compass for geometric construction problems
+(<a href="https://doi.org/10.1007/978-3-032-36039-7_39">ICDAR 2026</a>).</li>
   <li>
-<strong>Signage and menu understanding:</strong> document analysis of signage and restaurant menus for tourism.</li>
+<strong>From research to systems.</strong> The methods are combined into an automatic scoring system for digitized
+handwritten answers (<a href="https://doi.org/10.1109/ACCESS.2026.3663589">IEEE Access 2026</a>),
+and related techniques are filed as Japanese patents.</li>
 </ul>
-</div>
-  
-    
-    <div>
-<h3 id="-ai-for-education">
-<i class="icon fa-solid fa-pen-to-square"></i> AI for Education</h3>
-
-<ul>
-  <li>
-<strong>Automatic and semi-automatic scoring:</strong> AI systems that automate or support the scoring of exam answers.</li>
-</ul>
-</div>
-  
-</div>
-
-</div>
   </section>
 
   
