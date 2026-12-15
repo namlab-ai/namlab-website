@@ -33,26 +33,33 @@ and apply them to real-world data, with a particular focus on tourism.
 ## Research Themes
 
 {% capture col1 %}
-### {% include icon.html icon="fa-solid fa-map-location-dot" %} Tourism Data Science
+### {% include icon.html icon="fa-solid fa-map-location-dot" %} AI for Tourism
 
-- Computer vision for tourism image recognition, human mobility and crowd analysis
-- Tourism demand forecasting from mobility, weather, holiday, search-trend and social media data
-- Analysis of tourist behavior and emotions using multimodal data
+- Tourism demand forecasting from visitor numbers, weather, holidays, and social media trends
+- Analysis of tourism photos, social media posts, and historical documents
+- Personalized recommendation of destinations, hotels, and tour routes
+
+[Learn more →]({{ "research/#ai-for-tourism" | relative_url }})
 {% endcapture %}
 
 {% capture col2 %}
 ### {% include icon.html icon="fa-solid fa-file-lines" %} Document AI
 
-- Document analysis and recognition (tables, text, mathematical expressions)
-- Document visual question answering
-- Document analysis of signage and menus for tourism
+- Handwritten and historical text recognition (Japanese, kuzushiji, Nom)
+- Table recognition, including multilingual tables
+- Question answering on document images, tables, maps, and charts
+
+[Learn more →]({{ "research/#document-ai" | relative_url }})
 {% endcapture %}
 
 {% capture col3 %}
 ### {% include icon.html icon="fa-solid fa-pen-to-square" %} AI for Education
 
-- Automatic and semi-automatic scoring
-- Scoring support systems
+- Automatic scoring of handwritten answers by answer similarity (few-/zero-shot)
+- Very short, descriptive, math, and geometric construction answers
+- Scoring support systems tested with real school data
+
+[Learn more →]({{ "research/#ai-for-education" | relative_url }})
 {% endcapture %}
 
 <div class="themes">
@@ -61,7 +68,7 @@ and apply them to real-world data, with a particular focus on tourism.
 
 **Keywords:** Data Science, AI, Machine Learning, Deep Learning, Computer Vision,
 Large Language Models, Document Analysis and Recognition, Tourism Informatics,
-Tourism Data Analysis, Time Series Forecasting
+Tourism Data Analysis, Time Series Forecasting, Automatic Scoring
 
 {% include section.html %}
 
