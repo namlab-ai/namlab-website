@@ -13,7 +13,7 @@ nav:
 
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
 
-## Undergraduate Students
+## Students
 
 {% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
 
@@ -21,8 +21,10 @@ nav:
 
 ## Collaborative Researchers
 
+- [Masaki Nakagawa](https://scholar.google.com/citations?user=ndLqVfoAAAAJ&hl=en): Professor, Tokyo University of Agriculture and Technology
 - [Atsuhiro Takasu](https://www.nii.ac.jp/en/faculty/digital_content/takasu_atsuhiro/): Professor, National Institute of Informatics
-- [Takaya Kawakatsu](https://researchmap.jp/t.kat): Researcher, [Preferred Networks, Inc.](https://researchmap.jp/researchers?affiliation=Preferred%20Networks,%20Inc.&affiliation_search_range=affiliations)
-- [Masaki Nakagawa](https://researchmap.jp/read0008835): Professor, Tokyo University of Agriculture and Technology
-- [Cuong Tuan Nguyen](https://pami-lab.github.io/pi/): Lecturer, Vietnamese-German University
-- [Thao Do](https://scholar.google.com/citations?user=_KJqjjYAAAAJ&hl=en): Researcher, [KAIST](https://scholar.google.com/citations?view_op=view_org&hl=en&org=5340164518610934029)
+- [Takaya Kawakatsu](https://scholar.google.com/citations?user=baM3WmwAAAAJ&hl=en): Researcher, Preferred Networks, Inc.
+- [Cuong Tuan Nguyen](https://scholar.google.com/citations?user=Kx5aOYkAAAAJ&hl=en): Lecturer, Vietnamese-German University
+- [Hung Tuan Nguyen](https://scholar.google.com/citations?user=kSyqDBAAAAAJ&hl=en): Assistant Professor, Tokyo University of Agriculture and Technology
+- [Nghĩa Trương Thanh](https://scholar.google.com/citations?user=pzpt9sYAAAAJ&hl=en): Assistant Professor, Tokyo University of Agriculture and Technology
+- [Thao Do](https://scholar.google.com/citations?user=_KJqjjYAAAAJ&hl=en): Researcher, KAIST
