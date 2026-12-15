@@ -9,13 +9,10 @@ nav:
 
 {% include section.html %}
 
-## Principal Investigator
-
-{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
-
-## Students
-
-{% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
+{% include member-group.html title="Faculty" roles="pi,assistant-professor" %}
+{% include member-group.html title="Researchers" roles="researcher" %}
+{% include member-group.html title="Graduate Students" roles="d3,d2,d1,m2,m1" %}
+{% include member-group.html title="Undergraduate Students" roles="b4,b3" %}
 
 {% include section.html %}
 

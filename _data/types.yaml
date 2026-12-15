@@ -1,30 +1,47 @@
 # map general type to default/fallback icon, text, etc.
 
 # team member roles
+# order on the Members page is set in members/index.md
 
-principal-investigator:
+pi:
   icon: fa-solid fa-microscope
   description: Principal Investigator
 
-postdoc:
-  icon: fa-solid fa-glasses
-  description: Postdoctoral Researcher
+assistant-professor:
+  icon: fa-solid fa-chalkboard-user
+  description: Assistant Professor
 
-phd:
+researcher:
+  icon: fa-solid fa-flask
+  description: Researcher
+
+d3:
   icon: fa-solid fa-graduation-cap
-  description: PhD Student
+  description: Doctoral Student (D3)
 
-undergrad:
+d2:
+  icon: fa-solid fa-graduation-cap
+  description: Doctoral Student (D2)
+
+d1:
+  icon: fa-solid fa-graduation-cap
+  description: Doctoral Student (D1)
+
+m2:
+  icon: fa-solid fa-book-open-reader
+  description: Master's Student (M2)
+
+m1:
+  icon: fa-solid fa-book-open-reader
+  description: Master's Student (M1)
+
+b4:
   icon: fa-solid fa-user-graduate
-  description: Undergraduate Student
+  description: Undergraduate Student (B4)
 
-programmer:
-  icon: fa-solid fa-code
-  description: Programmer
-
-mascot:
-  icon: fa-solid fa-dog
-  description: Mascot
+b3:
+  icon: fa-solid fa-user-graduate
+  description: Undergraduate Student (B3)
 
 # general
 
