@@ -103,8 +103,6 @@ He received his Ph.D. from TUAT in 2021 under the supervision of Prof. Masaki Na
   Structure-Focused Multi-task Learning Approach for Structural Pattern Recognition and Analysis (PI)
 - **ROIS NII Open Collaborative Research (2023, 2024)** (PI)
 
-{% include section.html background="images/background.jpg" dark=true %}
-
 ## Join Us
 
 We welcome motivated students and researchers who are interested in AI, data science,
