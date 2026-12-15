@@ -37,4 +37,13 @@
   line-height: var(--compact);
 }
 
+.themes h3 > .anchor {
+  display: none;
+}
+
+.themes .cols > div > p:last-child {
+  margin: 15px 0 0 0 !important;
+  font-weight: var(--semi-bold);
+}
+
 /*# sourceMappingURL=themes.css.map */
