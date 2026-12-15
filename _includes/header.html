@@ -49,6 +49,9 @@
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
   <nav>
+    <a href="{{ "/" | relative_url }}" data-tooltip="Back to the home page">
+      Home
+    </a>
     {% assign pages = site.pages
       | where_exp: "page", "page.nav"
       | sort: "nav.order"
