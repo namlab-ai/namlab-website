@@ -84,12 +84,12 @@ He received his Ph.D. from TUAT in 2021 under the supervision of Prof. Masaki Na
 {%
   include button.html
   type="google-scholar"
-  link="https://scholar.google.com/citations?user=4n6BDKIAAAAJ"
+  link="4n6BDKIAAAAJ"
 %}
 {%
   include button.html
   type="orcid"
-  link="https://orcid.org/0000-0002-0856-3196"
+  link="0000-0002-0856-3196"
 %}
 {% endcapture %}
 
