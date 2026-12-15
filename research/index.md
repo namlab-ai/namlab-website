@@ -50,7 +50,10 @@ Once a table is recognized, users can ask questions about it in natural language
 Our work covers question answering on business document images
 ([TabIQA](https://doi.org/10.48550/arXiv.2303.14935), [WACV 2025](https://doi.org/10.1109/WACV61041.2025.00857)),
 reading maps and charts ([TerraArt](https://doi.org/10.48550/arXiv.2611.38849)),
-and evaluation tasks at NTCIR-19 on scientific claim verification and agricultural table extraction.
+and two NTCIR-19 shared tasks: cross-modal scientific claim verification
+([NTCIR-19 SciClaimEval](https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/09-NTCIR19-SCICLAIMEVAL-KawakatsuT.pdf))
+and agricultural table information extraction
+([NTCIR-19 DAGRI](https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/10-NTCIR19-DAGRI-KawakatsuT.pdf)).
 
 {% include section.html %}
 
