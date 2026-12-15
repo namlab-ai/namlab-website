@@ -4,17 +4,22 @@ image: images/photo.jpg
 role: principal-investigator
 affiliation: Tokyo Metropolitan University
 aliases:
-  - J. Smith
-  - J Smith
+  - Nam Tuan Ly
+  - N. T. Ly
+  - Ly Tuan Nam
 links:
-  home-page: https://researchmap.jp/namly?lang=en
+  home-page: https://namtuanly.github.io/
+  email: namly@tmu.ac.jp
   orcid: 0000-0002-0856-3196
+  google-scholar: 4n6BDKIAAAAJ
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Faucibus purus in massa tempor nec feugiat nisl pretium fusce.
-Elit at imperdiet dui accumsan.
-Duis tristique sollicitudin nibh sit amet commodo nulla facilisi.
-Vitae elementum curabitur vitae nunc sed velit dignissim sodales.
-Lacinia at quis risus sed vulputate odio ut.
-Magna eget est lorem ipsum.
+Associate Professor, Department of Tourism Science, Faculty of Urban Environmental Sciences, Tokyo Metropolitan University (since April 2026).
+
+Previously, Assistant Professor at Tokyo University of Agriculture and Technology (2023–2026),
+postdoctoral researcher at the National Institute of Informatics (2021–2023),
+and visiting researcher at Concordia University, Canada (2019).
+Ph.D. from Tokyo University of Agriculture and Technology (2021), supervised by Prof. Masaki Nakagawa.
+
+**Research interests:** Data Science, AI, Machine Learning, Deep Learning, Computer Vision,
+Large Language Models, Document Analysis and Recognition, Tourism Informatics.
