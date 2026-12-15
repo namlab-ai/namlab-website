@@ -1,7 +1,7 @@
 {% comment %}
   Show one group of members with a heading.
   roles: comma-separated list, in display order (e.g. "d3,d2,d1,m2,m1").
-  Inside one role, members are sorted by file name (family name first, e.g. chiba-akito.md).
+  Inside one role, members are sorted by file name (given-family, e.g. akito-chiba.md).
   The heading is hidden when the group has nobody.
 {% endcomment %}
 {% assign roles = include.roles | split: "," %}
