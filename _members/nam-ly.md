@@ -1,6 +1,6 @@
 ---
 name: Nam Tuan Ly
-image: images/avatar.svg
+image: images/nam-ly.jpg
 role: pi
 description: Associate Professor
 affiliation: Tokyo Metropolitan University
