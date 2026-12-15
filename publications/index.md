@@ -15,3 +15,8 @@ See also [Google Scholar](https://scholar.google.com/citations?user=4n6BDKIAAAAJ
 <div class="bibbase-list">
 <script src="https://bibbase.org/show?bib=https://bibbase.org/network/files/nDvstfnjPzvir833S&jsonp=1"></script>
 </div>
+
+<style>
+  .bibbase-list { text-align: left; }
+  .bibbase-list .bibbase_paper { margin-bottom: 1em; }
+</style>
