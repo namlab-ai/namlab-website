@@ -55,7 +55,9 @@ and apply them to real-world data, with a particular focus on tourism.
 - Scoring support systems
 {% endcapture %}
 
+<div class="themes">
 {% include cols.html col1=col1 col2=col2 col3=col3 %}
+</div>
 
 **Keywords:** Data Science, AI, Machine Learning, Deep Learning, Computer Vision,
 Large Language Models, Document Analysis and Recognition, Tourism Informatics,
@@ -99,9 +101,14 @@ He received his Ph.D. from TUAT in 2021 under the supervision of Prof. Masaki Na
 
 ## Funding
 
-- **JSPS KAKENHI Grant-in-Aid for Early-Career Scientists (2024–2027)** —
-  Structure-Focused Multi-task Learning Approach for Structural Pattern Recognition and Analysis (PI)
-- **ROIS NII Open Collaborative Research (2023, 2024)** (PI)
+- **Structure-Focused Multi-task Learning Approach for Structural Pattern Recognition and Analysis**  
+  JSPS KAKENHI Grant-in-Aid for Early-Career Scientists, Apr. 2024 – Mar. 2027 (PI)
+- **Multi-task Learning Approach for Analyzing Structure Patterns in Document Images**  
+  ROIS NII Open Collaborative Research 2024, Jul. 2024 – Mar. 2025 (PI)
+- **Table Analysis in Documents in Multiple Languages**  
+  ROIS NII Open Collaborative Research 2023, Jul. 2023 – Mar. 2024 (PI)
+- **An End-to-End Local Attention Based Model for Table Recognition**  
+  Overseas Travel Grant, The Telecommunications Advancement Foundation, Aug. 2023 – Oct. 2023
 
 ## Join Us
 
