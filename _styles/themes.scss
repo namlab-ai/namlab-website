@@ -40,3 +40,13 @@
   text-align: left;
   line-height: var(--compact);
 }
+
+// the heading anchor link takes its own row in the flex column; hide it in cards
+.themes h3 > .anchor {
+  display: none;
+}
+
+.themes .cols > div > p:last-child {
+  margin: 15px 0 0 0 !important;
+  font-weight: var(--semi-bold);
+}
