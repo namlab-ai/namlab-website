@@ -166,3 +166,70 @@ header[data-big] {
     font-size: var(--large);
   }
 }
+
+// NamLab lockup (same as footer and logo kit)
+.lab-lockup {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  line-height: 1;
+}
+
+.lab-name {
+  font-family: var(--title);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  text-transform: none;
+}
+
+.lab-name > span {
+  color: #3fb3ec;
+}
+
+.lab-tagline {
+  font-size: 12px;
+  letter-spacing: 0.2px;
+  opacity: 0.85;
+}
+
+header:not([data-big]) .logo {
+  height: 46px;
+}
+
+header[data-big] {
+  .logo {
+    height: 96px;
+  }
+
+  .lab-lockup {
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+  }
+
+  .lab-name {
+    font-size: 60px;
+    letter-spacing: -0.5px;
+  }
+
+  .lab-tagline {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 600px) {
+  header[data-big] {
+    .logo {
+      height: 80px;
+    }
+
+    .lab-name {
+      font-size: 46px;
+    }
+
+    .lab-tagline {
+      font-size: 17px;
+    }
+  }
+}
