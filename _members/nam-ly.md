@@ -1,5 +1,5 @@
 ---
-name: Nam Tuan LY
+name: Nam Tuan Ly
 image: images/nam-ly.jpg
 role: pi
 description: Associate Professor
