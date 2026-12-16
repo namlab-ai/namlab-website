@@ -3,7 +3,7 @@
 
 # Welcome to NamLab
 
-**NamLab (Applied Data Science & AI Research Laboratory)** is a research group in the
+**NamLab (Applied Data Science & AI Lab)** is a research group in the
 Graduate School of Urban Environmental Sciences,
 Tokyo Metropolitan University (TMU).
 We develop AI methods (computer vision, document understanding, and large language models)
