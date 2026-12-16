@@ -44,4 +44,72 @@ footer .icon {
   opacity: 0.85;
 }
 
+.footer-brand {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer-divider {
+  width: 1px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.footer-lab {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.footer-lab img {
+  height: 60px;
+  width: auto;
+}
+
+.footer-lab-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.footer-lab-name {
+  font-family: var(--title);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+.footer-lab-name > span {
+  color: #3fb3ec;
+}
+
+.footer-lab-sub {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.2px;
+}
+
+footer a.footer-lab:hover {
+  color: inherit !important;
+  opacity: 0.85;
+}
+
+@media (max-width: 800px) {
+  .footer-brand {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .footer-divider {
+    width: 120px;
+    height: 1px;
+  }
+}
+
 /*# sourceMappingURL=footer.css.map */
