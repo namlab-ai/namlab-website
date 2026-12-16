@@ -15,7 +15,7 @@ links:
   google-scholar: 4n6BDKIAAAAJ
 ---
 
-Associate Professor, Department of Tourism Science, Faculty of Urban Environmental Sciences, Tokyo Metropolitan University (since April 2026).
+Associate Professor, Graduate School of Urban Environmental Sciences, Tokyo Metropolitan University (since April 2026).
 
 Previously, Assistant Professor at Tokyo University of Agriculture and Technology (2023–2026),
 postdoctoral researcher at the National Institute of Informatics (2021–2023),
