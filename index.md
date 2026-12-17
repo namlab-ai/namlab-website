@@ -33,13 +33,13 @@ and apply them to real-world data, with a particular focus on tourism.
 ## Research Themes
 
 {% capture col1 %}
-### {% include icon.html icon="fa-solid fa-file-lines" %} Document AI
+### {% include icon.html icon="fa-solid fa-file-lines" %} Document Analysis
 
 - Handwritten and historical text recognition (Japanese, kuzushiji, Nom)
 - Table recognition, including multilingual tables
 - Question answering on document images, tables, maps, and charts
 
-[Learn more →]({{ "research/#document-ai" | relative_url }})
+[Learn more →]({{ "research/#document-analysis" | relative_url }})
 {% endcapture %}
 
 {% capture col2 %}

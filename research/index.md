@@ -9,22 +9,22 @@ nav:
 
 NamLab develops AI and data science methods, such as computer vision, deep learning,
 and large language models, and applies them to a wide range of real-world problems.
-Our main focus is on three themes: **Document AI**, **AI for Tourism**, and **AI for Education**.
+Our main focus is on three themes: **Document Analysis**, **AI for Tourism**, and **AI for Education**.
 They share one question: *how can AI read, understand, and make use of complex real-world data?*
 
 {% include figure.html image="images/research/overview.svg" caption="Overview of NamLab research: real-world data, AI methods, and the three application areas." width="100%" %}
 
 {% include section.html %}
 
-## {% include icon.html icon="fa-solid fa-file-lines" %}Document AI
+## {% include icon.html icon="fa-solid fa-file-lines" %}Document Analysis
 
 Much of the world's information is locked inside document images: handwritten notes, historical manuscripts,
 scanned reports, and tables.
-Our Document AI research covers document analysis, recognition, and understanding:
+Our Document Analysis research covers the analysis, recognition, and understanding of documents:
 we build deep learning models that **read** these images, turn them into **structured data**,
 and **answer questions** about them.
 
-{% include figure.html image="images/research/document-ai.svg" caption="Document AI pipeline: from a document image to recognized, structured content, and then to question answering." width="100%" %}
+{% include figure.html image="images/research/document-analysis.svg" caption="Document analysis pipeline: from a document image to recognized, structured content, and then to question answering." width="100%" %}
 
 **Handwritten and historical text recognition.**
 Our models read whole handwritten text lines, especially in Japanese, without first cutting them into characters,
