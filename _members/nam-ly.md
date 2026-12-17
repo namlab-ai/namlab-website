@@ -23,4 +23,4 @@ and visiting researcher at Concordia University, Canada (2019).
 Ph.D. from Tokyo University of Agriculture and Technology (2021), supervised by Prof. Masaki Nakagawa.
 
 **Research interests:** Data Science, AI, Machine Learning, Deep Learning, Computer Vision,
-Large Language Models, Document Analysis and Recognition, Tourism Informatics.
+Large Language Models, Document AI, AI for Tourism, AI for Education.
