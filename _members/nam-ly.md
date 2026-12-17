@@ -22,4 +22,4 @@ postdoctoral researcher at the National Institute of Informatics (2021–2023),
 and visiting researcher at Concordia University, Canada (2019).
 Ph.D. from Tokyo University of Agriculture and Technology (2021), supervised by Prof. Masaki Nakagawa.
 
-**Research interests:** Deep Learning, Computer Vision, LLM & VLM, Document Analysis, Tourism Data Science, AI for Education.
+**Research interests:** Deep Learning, Computer Vision, LLM & VLM, Document Analysis, AI for Tourism, AI for Education.
