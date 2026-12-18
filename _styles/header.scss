@@ -233,3 +233,23 @@ header[data-big] {
     }
   }
 }
+
+// larger menu text
+nav {
+  font-size: 20px;
+  gap: 14px;
+  letter-spacing: 0.3px;
+}
+
+header[data-big] nav {
+  font-size: 22px;
+  gap: 18px;
+}
+
+@media (max-width: 600px) {
+  nav,
+  header[data-big] nav {
+    font-size: 19px;
+    gap: 10px;
+  }
+}
