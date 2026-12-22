@@ -18,7 +18,7 @@ tooltip: 研究室のメンバーと共同研究者
 
 - [中川 正樹](https://scholar.google.com/citations?user=ndLqVfoAAAAJ&hl=ja)：東京農工大学 教授
 - [高須 淳宏](https://www.nii.ac.jp/en/faculty/digital_content/takasu_atsuhiro/)：国立情報学研究所 教授
-- [Takaya Kawakatsu](https://scholar.google.com/citations?user=baM3WmwAAAAJ&hl=ja)：株式会社Preferred Networks 研究員
+- [川勝 孝也](https://researchmap.jp/t.kat)：株式会社Preferred Networks 研究員
 - [Cuong Tuan Nguyen](https://scholar.google.com/citations?user=Kx5aOYkAAAAJ&hl=ja)：越独大学（ベトナム） 講師
 - [Hung Tuan Nguyen](https://scholar.google.com/citations?user=kSyqDBAAAAAJ&hl=ja)：東京農工大学 助教
 - [Nghĩa Trương Thanh](https://scholar.google.com/citations?user=pzpt9sYAAAAJ&hl=ja)：東京農工大学 助教

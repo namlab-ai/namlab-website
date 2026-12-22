@@ -60,7 +60,7 @@ tooltip: 研究テーマとプロジェクト
 - **Table Analysis in Documents in Multiple Languages**  
   国立情報学研究所（NII）2023年度 公募型共同研究、2023年7月〜2024年3月（研究代表者）
 - **An End-to-End Local Attention Based Model for Table Recognition**  
-  電気通信普及財団 海外渡航旅費援助、2023年8月〜2023年10月
+  公益財団法人電気通信普及財団 海外渡航旅費援助、2023年8月〜2023年10月
 
 {% include section.html %}
 
