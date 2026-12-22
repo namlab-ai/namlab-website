@@ -1,17 +1,34 @@
+{% comment %} links to the older and newer post in the same language {% endcomment %}
+{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
+{% assign newer = nil %}
+{% assign older = nil %}
+{% assign found = false %}
+{% assign langposts = site.posts | where: "lang", page.lang %}
+{% for item in langposts %}
+  {% if found %}
+    {% assign older = item %}
+    {% break %}
+  {% elsif item.url == include.post.url %}
+    {% assign found = true %}
+  {% else %}
+    {% assign newer = item %}
+  {% endif %}
+{% endfor %}
+
 <div class="post-nav">
   <span>
-    {% if include.post.previous %}
-      {% include icon.html icon="fa-solid fa-angle-left" %} Previous post<br>
-      <a href="{{ include.post.previous.url | relative_url }}">
-        {{ include.post.previous.title }}
+    {% if older %}
+      {% include icon.html icon="fa-solid fa-angle-left" %} {{ t.older_post }}<br>
+      <a href="{{ older.url | relative_url }}">
+        {{ older.title }}
       </a>
     {% endif %}
   </span>
   <span>
-    {% if include.post.next %}
-      Next post {% include icon.html icon="fa-solid fa-angle-right" %}<br>
-      <a href="{{ include.post.next.url | relative_url }}">
-        {{ include.post.next.title }}
+    {% if newer %}
+      {{ t.newer_post }} {% include icon.html icon="fa-solid fa-angle-right" %}<br>
+      <a href="{{ newer.url | relative_url }}">
+        {{ newer.title }}
       </a>
     {% endif %}
   </span>

@@ -1,0 +1,24 @@
+{% comment %}
+  news items in the language of the current page.
+  English items: _posts/, Japanese items: ja/_posts/
+{% endcomment %}
+{% assign newsposts = site.posts | where: "lang", page.lang %}
+
+{% if newsposts.size > 0 %}
+
+{% assign newstags = newsposts | map: "tags" %}
+{% assign newsfilter = "lang == '" | append: page.lang | append: "'" %}
+
+{% include search-box.html %}
+
+{% include tags.html tags=newstags %}
+
+{% include search-info.html %}
+
+{% include list.html data="posts" component="post-excerpt" filter=newsfilter %}
+
+{% else %}
+
+<p class="center">{{ site.data.i18n[page.lang].no_news }}</p>
+
+{% endif %}

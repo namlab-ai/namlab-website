@@ -1,8 +1,4 @@
 {% include lang-pair.html %}
-{% comment %} English-only page: the Japanese button goes to the Japanese home page {% endcomment %}
-{% unless has_pair %}
-  {% assign ja_url = "/ja/" %}
-{% endunless %}
 <div class="lang-switch" role="group" aria-label="{{ t.switch_label }}">
   <a
     href="{{ en_url | relative_url | uri_escape }}"

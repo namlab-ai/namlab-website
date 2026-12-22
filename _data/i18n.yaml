@@ -9,6 +9,13 @@ en:
   tmu_url: https://www.tmu.ac.jp/english/index.html
   tourism_url: https://tourism.ues.tmu.ac.jp/en
   locale: en_US
+  no_news: News will be posted here soon.
+  search: Search items on this page
+  clear_search: Clear search
+  date_format: "%B %d, %Y"
+  published: Originally published on
+  older_post: Previous post
+  newer_post: Next post
 
 ja:
   site_title: ナム研究室 - 応用データサイエンス・AI研究室
@@ -20,12 +27,13 @@ ja:
   tmu_url: https://www.tmu.ac.jp/
   tourism_url: https://tourism.ues.tmu.ac.jp/ja
   locale: ja_JP
-
-  # menu text for pages that only exist in English (key = English page title, lowercase)
-  english_only:
-    news:
-      title: ニュース
-      tooltip: ニュース（英語ページ）
+  no_news: お知らせは準備中です。
+  search: このページ内を検索
+  clear_search: 検索をクリア
+  date_format: "%Y年%-m月%-d日"
+  published: 公開日
+  older_post: 前の記事
+  newer_post: 次の記事
 
   # member roles, same keys as in types.yaml
   roles:
