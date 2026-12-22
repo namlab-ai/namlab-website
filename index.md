@@ -7,7 +7,7 @@
 Graduate School of Urban Environmental Sciences,
 Tokyo Metropolitan University (TMU).
 We develop AI methods (computer vision, document understanding, and large language models)
-and apply them to real-world data, with a particular focus on tourism.
+and apply them to real-world data, with a particular focus on tourism and education data.
 
 {%
   include button.html
