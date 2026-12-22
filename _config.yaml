@@ -40,6 +40,13 @@ defaults:
       type: "posts"
     values:
       layout: post
+  # Japanese news in /ja/_posts
+  - scope:
+      path: "ja"
+      type: "posts"
+    values:
+      layout: post
+      lang: ja
 
 collections:
   # generate page for each member
