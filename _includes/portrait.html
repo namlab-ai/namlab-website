@@ -9,14 +9,32 @@
 
 {% assign type = site.data.types[member.role] %}
 
+{% assign membername = member.name %}
+{% assign membersubname = nil %}
+{% assign memberdescription = member.description | default: type.description %}
+{% assign memberaffiliation = member.affiliation %}
+{% assign memberurl = member.url %}
+{% if page.lang == "ja" %}
+  {% if member.ja.name %}
+    {% assign membername = member.ja.name %}
+    {% assign membersubname = member.name %}
+  {% endif %}
+  {% assign memberdescription = member.ja.description
+    | default: site.data.i18n.ja.roles[member.role]
+    | default: memberdescription
+  %}
+  {% assign memberaffiliation = member.ja.affiliation | default: member.affiliation %}
+  {% assign memberurl = member.url | prepend: "/ja" %}
+{% endif %}
+
 <div class="portrait-wrapper">
   <a
     {% if page.slug != member.slug %}
-      href="{{ member.url | relative_url | uri_escape }}"
+      href="{{ memberurl | relative_url | uri_escape }}"
     {% endif %}
     class="portrait"
     data-style="{{ include.style }}"
-    aria-label="{{ member.name | default: "member link" | regex_strip }}"
+    aria-label="{{ membername | default: "member link" | regex_strip }}"
   >
     {% if type %}
       {% include icon.html icon=type.icon %}
@@ -30,21 +48,27 @@
       {% include fallback.html %}
     >
 
-    {% if member.name %}
+    {% if membername %}
       <span class="portrait-name">
-        {{ member.name }}
+        {{ membername }}
       </span>
     {% endif %}
 
-    {% if member.description or type %}
+    {% if membersubname %}
+      <span class="portrait-subname" lang="en">
+        {{ membersubname }}
+      </span>
+    {% endif %}
+
+    {% if memberdescription %}
       <span class="portrait-description">
-        {{ member.description | default: type.description }}
+        {{ memberdescription }}
       </span>
     {% endif %}
 
-    {% if member.affiliation %}
+    {% if memberaffiliation %}
       <span class="portrait-affiliation">
-        {{ member.affiliation }}
+        {{ memberaffiliation }}
       </span>
     {% endif %}
   </a>

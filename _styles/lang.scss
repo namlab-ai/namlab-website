@@ -1,0 +1,91 @@
+---
+---
+
+// EN / 日本語 switch in the header
+.lang-switch {
+  display: flex;
+  order: 2;
+  border: solid 1px currentColor;
+  border-radius: 999px;
+  color: var(--text);
+  font-family: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.lang-switch a {
+  padding: 7px 11px;
+  transition: background var(--transition), color var(--transition);
+}
+
+.lang-switch a[aria-current] {
+  background: var(--text);
+  color: var(--background);
+}
+
+.lang-switch a:not([aria-current]):hover {
+  background: var(--overlay);
+}
+
+header nav {
+  order: 1;
+}
+
+// big header (home page): put the switch in the top right corner
+header[data-big] .lang-switch {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+// phones: logo, switch, menu button on one line, menu below
+header:not([data-big]) {
+  @media (max-width: 700px) {
+    .lang-switch {
+      order: 0;
+    }
+  }
+}
+
+@media (max-width: 420px) {
+  header:not([data-big]) {
+    gap: 12px;
+  }
+
+  .lang-switch {
+    font-size: 13px;
+  }
+
+  .lang-switch a {
+    padding: 6px 8px;
+  }
+}
+
+// member cards on Japanese pages: name in roman letters under the Japanese name
+.portrait-subname {
+  color: var(--gray);
+  font-size: 0.9em;
+}
+
+// Japanese text
+html:lang(ja) {
+  --title: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --heading: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --body: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+
+  body {
+    line-break: strict;
+  }
+
+  h1,
+  h2,
+  h3 {
+    word-break: auto-phrase;
+  }
+
+  .figure-caption {
+    font-style: normal;
+  }
+}

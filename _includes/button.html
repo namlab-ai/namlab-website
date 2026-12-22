@@ -1,11 +1,19 @@
 {% assign button = include %}
+{% if page.lang == "ja" %}
+  {% assign button = button | hash_default: site.data.i18n.ja.types[include.type] %}
+{% endif %}
 {% assign button = button | hash_default: site.data.types[include.type] %}
+
+{% assign buttonlink = button.link | replace: "$LINK", button.link %}
+{% if page.lang == "ja" %}
+  {% assign buttonlink = buttonlink | replace: "?lang=en", "?lang=ja" %}
+{% endif %}
 
 {% if button.link or button.icon or button.text %}
   <div class="button-wrapper">
     <a
       class="button"
-      href="{{ button.link | replace: "$LINK", button.link | relative_url }}"
+      href="{{ buttonlink | relative_url }}"
       {% if button.tooltip %}
         data-tooltip="{{ button.tooltip | xml_escape }}"
       {% endif %}

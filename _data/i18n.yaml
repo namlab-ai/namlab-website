@@ -1,0 +1,56 @@
+# text used by the shared parts of the site (header, footer, member cards...)
+# English pages: normal folders. Japanese pages: same path under ja/
+
+en:
+  home_url: /
+  home: Home
+  home_tooltip: Back to the home page
+  switch_label: Language
+  tmu_url: https://www.tmu.ac.jp/english/index.html
+  tourism_url: https://tourism.ues.tmu.ac.jp/en
+  locale: en_US
+
+ja:
+  site_title: ナム研究室 - 応用データサイエンス・AI研究室
+  site_description: 東京都立大学 観光科学域のナム研究室（応用データサイエンス・AI研究室）。文書解析、観光のためのAI、教育のためのAIを中心に研究しています。
+  home_url: /ja/
+  home: ホーム
+  home_tooltip: トップページへ戻る
+  switch_label: 言語
+  tmu_url: https://www.tmu.ac.jp/
+  tourism_url: https://tourism.ues.tmu.ac.jp/ja
+  locale: ja_JP
+
+  # menu text for pages that only exist in English (key = English page title, lowercase)
+  english_only:
+    news:
+      title: ニュース
+      tooltip: ニュース（英語ページ）
+
+  # member roles, same keys as in types.yaml
+  roles:
+    pi: 研究室主宰者
+    assistant-professor: 助教
+    researcher: 研究員
+    d3: 博士後期課程3年
+    d2: 博士後期課程2年
+    d1: 博士後期課程1年
+    m2: 博士前期課程2年
+    m1: 博士前期課程1年
+    b4: 学部4年
+    b3: 学部3年
+
+  # button text, same keys as in types.yaml
+  types:
+    home-page:
+      text: 個人ページ
+      tooltip: 個人ページ
+    email:
+      text: メール
+      tooltip: メール
+    phone:
+      text: 電話番号
+      tooltip: 電話番号
+    address:
+      text: 住所
+      tooltip: 住所
