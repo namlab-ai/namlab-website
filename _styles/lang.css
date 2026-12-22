@@ -1,0 +1,93 @@
+.lang-switch {
+  display: flex;
+  order: 2;
+  border: solid 1px currentColor;
+  border-radius: 999px;
+  color: var(--text);
+  font-family: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.lang-switch a {
+  padding: 7px 11px;
+  transition: background var(--transition), color var(--transition);
+}
+
+.lang-switch a[aria-current] {
+  background: var(--text);
+  color: var(--background);
+}
+
+.lang-switch a:not([aria-current]):hover {
+  background: var(--overlay);
+}
+
+header nav {
+  order: 1;
+}
+
+header[data-big] .lang-switch {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+header:not([data-big]) .logo {
+  flex-shrink: 0;
+}
+header:not([data-big]) .lab-tagline {
+  white-space: nowrap;
+}
+@media (max-width: 1100px) {
+  header:not([data-big]) nav {
+    font-size: 17px;
+    gap: 6px;
+  }
+}
+@media (max-width: 940px) {
+  header:not([data-big]) .lang-switch {
+    order: 0;
+  }
+  header:not([data-big]) nav {
+    font-size: 19px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  header:not([data-big]) {
+    gap: 12px;
+  }
+  .lang-switch {
+    font-size: 13px;
+  }
+  .lang-switch a {
+    padding: 6px 8px;
+  }
+}
+.portrait-subname {
+  color: var(--gray);
+  font-size: 0.9em;
+}
+
+html:lang(ja) {
+  --title: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --heading: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --body: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+}
+html:lang(ja) body {
+  line-break: strict;
+}
+html:lang(ja) h1,
+html:lang(ja) h2,
+html:lang(ja) h3 {
+  word-break: auto-phrase;
+}
+html:lang(ja) .figure-caption {
+  font-style: normal;
+}
+
+/*# sourceMappingURL=lang.css.map */
