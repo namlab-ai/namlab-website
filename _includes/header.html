@@ -53,10 +53,6 @@
           {% assign href = jahref %}
           {% assign label = japage.title %}
           {% assign tip = japage.tooltip %}
-        {% else %}
-          {% assign key = item.title | downcase %}
-          {% assign label = t.english_only[key].title | default: item.title %}
-          {% assign tip = t.english_only[key].tooltip | default: tip %}
         {% endif %}
       {% endif %}
       <a

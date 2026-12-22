@@ -1,18 +1,37 @@
 {% comment %}
   finds the English and Japanese versions of the current page.
-  sets: en_url, ja_url, has_pair (false if the page has no Japanese version)
+  sets: en_url, ja_url, has_pair (false if the page has no version in the other language).
+  without a pair, the other url is the News page (for news items) or the home page.
 {% endcomment %}
 {% if page.lang == "ja" %}
-  {% assign en_url = page.url | remove_first: "/ja" %}
   {% assign ja_url = page.url %}
-  {% assign has_pair = true %}
+  {% assign en_url = page.url | remove_first: "/ja" %}
+  {% assign other_url = en_url %}
 {% else %}
   {% assign en_url = page.url %}
   {% assign ja_url = page.url | prepend: "/ja" %}
-  {% assign ja_found = site.pages | where: "url", ja_url | first %}
-  {% if ja_found %}
-    {% assign has_pair = true %}
+  {% assign other_url = ja_url %}
+{% endif %}
+
+{% assign pair = site.pages | where: "url", other_url | first %}
+{% unless pair %}
+  {% assign pair = site.posts | where: "url", other_url | first %}
+{% endunless %}
+{% unless pair %}
+  {% assign pair = site.members | where: "url", other_url | first %}
+{% endunless %}
+
+{% if pair %}
+  {% assign has_pair = true %}
+{% else %}
+  {% assign has_pair = false %}
+  {% assign fallback = "/" %}
+  {% if page.collection == "posts" %}
+    {% assign fallback = "/news/" %}
+  {% endif %}
+  {% if page.lang == "ja" %}
+    {% assign en_url = fallback %}
   {% else %}
-    {% assign has_pair = false %}
+    {% assign ja_url = fallback | prepend: "/ja" %}
   {% endif %}
 {% endif %}

@@ -1,3 +1,4 @@
+{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
 <div class="post-info">
   {% if include.author %}
     {% assign authors = include.author
@@ -22,10 +23,10 @@
     {% endfor %}
   {% endif %}
 
-  {% assign published = include.published | date: "%B %d, %Y" %}
+  {% assign published = include.published | date: t.date_format %}
 
   {% if published %}
-    <span data-tooltip="Originally published on">
+    <span data-tooltip="{{ t.published }}">
       {% include icon.html icon="fa-regular fa-calendar" %}
       <span>{{ published }}</span>
     </span>
@@ -33,5 +34,6 @@
 </div>
 
 {% if include.tags %}
-  {% include tags.html tags=include.tags link="news" %}
+  {% assign newslink = t.home_url | append: "news/" %}
+  {% include tags.html tags=include.tags link=newslink %}
 {% endif %}
