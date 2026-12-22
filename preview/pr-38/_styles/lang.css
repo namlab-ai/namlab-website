@@ -35,9 +35,25 @@ header[data-big] .lang-switch {
   right: 20px;
 }
 
-@media (max-width: 700px) {
+header:not([data-big]) .logo {
+  flex-shrink: 0;
+}
+header:not([data-big]) .lab-tagline {
+  white-space: nowrap;
+}
+@media (max-width: 1100px) {
+  header:not([data-big]) nav {
+    font-size: 17px;
+    gap: 6px;
+  }
+}
+@media (max-width: 940px) {
   header:not([data-big]) .lang-switch {
     order: 0;
+  }
+  header:not([data-big]) nav {
+    font-size: 19px;
+    gap: 10px;
   }
 }
 
