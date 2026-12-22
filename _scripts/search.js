@@ -136,8 +136,13 @@
 
       // info template
       let info = "";
-      info += `Showing ${x.toLocaleString()} of ${n.toLocaleString()} results<br>`;
-      info += "<a href='./'>Clear search</a>";
+      if (document.documentElement.lang === "ja") {
+        info += `${n.toLocaleString()}件中${x.toLocaleString()}件を表示<br>`;
+        info += "<a href='./'>検索をクリア</a>";
+      } else {
+        info += `Showing ${x.toLocaleString()} of ${n.toLocaleString()} results<br>`;
+        info += "<a href='./'>Clear search</a>";
+      }
 
       // set info HTML string
       boxes.forEach((el) => (el.innerHTML = info));
