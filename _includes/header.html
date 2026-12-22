@@ -1,3 +1,4 @@
+{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
 {% assign image = page.header | default: site.header %}
 {% assign dark = page.header-dark | is_nil: site.header-dark | is_nil: true %}
 
@@ -9,41 +10,61 @@
   {% if dark == true or dark == false %}
     data-dark="{{ dark }}"
   {% endif %}
-  {% if page.url == "/" %}
+  {% if page.url == t.home_url %}
     data-big
   {% endif %}
 >
-  <a href="{{ "/" | relative_url }}" class="home">
+  <a href="{{ t.home_url | relative_url }}" class="home">
     {% if logo %}
       <span class="logo">
         <img src="{{ logo | relative_url | uri_escape }}" alt="NamLab logo">
       </span>
     {% endif %}
-    <span class="title-text lab-lockup" data-tooltip="Home">
+    <span class="title-text lab-lockup" data-tooltip="{{ t.home }}">
       <span class="lab-name">Nam<span>Lab</span></span>
       <span class="lab-tagline">Applied Data Science &amp; AI Lab</span>
     </span>
   </a>
 
+  {% include lang-switch.html %}
+
   <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
 
   <nav>
-    <a href="{{ "/" | relative_url }}" data-tooltip="Back to the home page">
-      Home
+    <a href="{{ t.home_url | relative_url }}" data-tooltip="{{ t.home_tooltip }}">
+      {{ t.home }}
     </a>
-    {% assign pages = site.pages
-      | where_exp: "page", "page.nav"
+    {% comment %}
+      menu order comes from the English pages (nav.order).
+      on Japanese pages, each item points to the same page under ja/ if it exists.
+    {% endcomment %}
+    {% assign navpages = site.pages
+      | where_exp: "item", "item.nav"
       | sort: "nav.order"
     %}
-    {% for page in pages %}
-      {% if page.nav %}
-        <a
-          href="{{ page.dir | relative_url | uri_escape }}"
-          data-tooltip="{{ page.nav.tooltip | xml_escape }}"
-        >
-          {{ page.title }}
-        </a>
+    {% for item in navpages %}
+      {% assign href = item.dir %}
+      {% assign label = item.title %}
+      {% assign tip = item.nav.tooltip %}
+      {% if page.lang == "ja" %}
+        {% assign jahref = item.dir | prepend: "/ja" %}
+        {% assign japage = site.pages | where: "url", jahref | first %}
+        {% if japage %}
+          {% assign href = jahref %}
+          {% assign label = japage.title %}
+          {% assign tip = japage.tooltip %}
+        {% else %}
+          {% assign key = item.title | downcase %}
+          {% assign label = t.english_only[key].title | default: item.title %}
+          {% assign tip = t.english_only[key].tooltip | default: tip %}
+        {% endif %}
       {% endif %}
+      <a
+        href="{{ href | relative_url | uri_escape }}"
+        data-tooltip="{{ tip | xml_escape }}"
+      >
+        {{ label }}
+      </a>
     {% endfor %}
   </nav>
 </header>

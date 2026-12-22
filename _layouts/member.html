@@ -22,9 +22,15 @@ layout: default
 
 {% if page.role == "pi" %}
   <p class="center">
-    <a href="{{ "publications/" | relative_url }}">
-      See {{ page.name | default: page.title }}'s papers on the Publications page
-    </a>
+    {% if page.lang == "ja" %}
+      <a href="{{ "ja/publications/" | relative_url }}">
+        {{ page.title }}の論文一覧（研究業績ページ）
+      </a>
+    {% else %}
+      <a href="{{ "publications/" | relative_url }}">
+        See {{ page.name | default: page.title }}'s papers on the Publications page
+      </a>
+    {% endif %}
   </p>
 {% endif %}
 

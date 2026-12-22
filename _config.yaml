@@ -24,6 +24,12 @@ defaults:
       path: ""
     values:
       layout: default
+      lang: en
+  # Japanese pages
+  - scope:
+      path: "ja"
+    values:
+      lang: ja
   # markdown files in /_members
   - scope:
       type: "members"

@@ -1,3 +1,5 @@
+{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
+{% assign sitetitle = t.site_title | default: site.title %}
 {% assign filename = page.path | split: "/" | last %}
 {% if page.name and page.name != filename %}
   {% assign title = page.name %}
@@ -13,14 +15,14 @@
 {% if title and title != "" %}
   {% assign fulltitle = fulltitle | push: title %}
 {% endif %}
-{% if site.title and site.title != "" %}
-  {% assign fulltitle = fulltitle | push: site.title %}
+{% if sitetitle and sitetitle != "" %}
+  {% assign fulltitle = fulltitle | push: sitetitle %}
 {% endif %}
 {% assign fulltitle = fulltitle | join: " | " %}
 
 {% assign subtitle = site.subtitle %}
 
-{% assign description = page.description | default: site.description %}
+{% assign description = page.description | default: t.site_description | default: site.description %}
 {% if site.subtitle %}
   {% capture description -%}
     {{ site.subtitle }}. {{ description }}
@@ -55,11 +57,11 @@
 <meta name="description" content="{{ description }}">
 
 <meta property="og:title" content="{{ title }}">
-<meta property="og:site_title" content="{{ site.title | xml_escape }}">
+<meta property="og:site_title" content="{{ sitetitle | xml_escape }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ url }}">
 <meta property="og:image" content="{{ share }}">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="{{ t.locale }}">
 
 <meta property="twitter:title" content="{{ title }}">
 <meta property="twitter:description" content="{{ description }}">
@@ -101,3 +103,9 @@
 </script>
 
 <link rel="alternate" type="application/rss+xml" href="{{ feed }}">
+
+{% include lang-pair.html %}
+{% if has_pair %}
+  <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+  <link rel="alternate" hreflang="ja" href="{{ ja_url | absolute_url }}">
+{% endif %}

@@ -1,3 +1,4 @@
+{% assign t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
 {% assign image = page.footer | default: site.footer %}
 {% assign dark = page.footer-dark | is_nil: site.footer-dark | is_nil: true %}
 
@@ -18,7 +19,7 @@
   <div class="footer-brand">
     <a
       class="footer-lab"
-      href="{{ "/" | relative_url }}"
+      href="{{ t.home_url | relative_url }}"
       aria-label="NamLab home"
     >
       <img src="{{ "images/namlab-logo.svg" | relative_url }}" alt="">
@@ -33,7 +34,7 @@
   <div class="footer-logos">
     <a
       class="footer-logo"
-      href="https://www.tmu.ac.jp/english/index.html"
+      href="{{ t.tmu_url }}"
       target="_blank"
       rel="noopener"
       aria-label="Tokyo Metropolitan University"
@@ -42,7 +43,7 @@
     </a>
     <a
       class="footer-logo"
-      href="https://tourism.ues.tmu.ac.jp/en"
+      href="{{ t.tourism_url }}"
       target="_blank"
       rel="noopener"
       aria-label="Department of Tourism Science, Tokyo Metropolitan University"
@@ -62,7 +63,7 @@
 
   <div>
     &copy; {{ site.time | date: "%Y" }}
-    {{ site.title }}
+    {{ t.site_title | default: site.title }}
     &nbsp; | &nbsp; Built with
     <a href="https://github.com/greenelab/lab-website-template">
       Lab Website Template
