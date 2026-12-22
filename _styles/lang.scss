@@ -40,11 +40,34 @@ header[data-big] .lang-switch {
   right: 20px;
 }
 
-// phones: logo, switch, menu button on one line, menu below
+// keep the logo and tagline on one line
 header:not([data-big]) {
-  @media (max-width: 700px) {
+  .logo {
+    flex-shrink: 0;
+  }
+
+  .lab-tagline {
+    white-space: nowrap;
+  }
+
+  // medium windows: slightly smaller menu so everything fits
+  @media (max-width: 1100px) {
+    nav {
+      font-size: 17px;
+      gap: 6px;
+    }
+  }
+
+  // phones and tablets ($collapse in header.scss):
+  // logo, switch, menu button on one line, menu below
+  @media (max-width: 940px) {
     .lang-switch {
       order: 0;
+    }
+
+    nav {
+      font-size: 19px;
+      gap: 10px;
     }
   }
 }
