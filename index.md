@@ -83,7 +83,7 @@ Tourism Data Analysis, Time Series Forecasting, Automatic Scoring
 Previously, he was an Assistant Professor at Tokyo University of Agriculture and Technology (TUAT, 2023–2026),
 a postdoctoral researcher at the National Institute of Informatics (NII, 2021–2023),
 and a visiting researcher at Concordia University, Canada (2019).
-He received his Ph.D. from TUAT in 2021 under the supervision of Prof. Masaki Nakagawa.
+He received his Ph.D. from TUAT in 2021.
 
 {%
   include button.html
