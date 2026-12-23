@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 4 84 110" width="84" height="110" role="img" aria-label="NamLab logo">
-<path d="M60 112 C51 101 20 72 20 46 A40 40 0 1 1 100 46 C100 72 69 101 60 112 Z" fill="#0795d9"/>
-<path d="M41 22 H68 L80 34 V70 H41 Z" fill="#ffffff"/>
-<path d="M68 22 V34 H80" fill="none" stroke="#0795d9" stroke-width="3" stroke-linejoin="round"/>
-<g stroke="#1f2937" stroke-width="4" stroke-linecap="round"><line x1="48" y1="40" x2="60" y2="40"/><line x1="48" y1="50" x2="56" y2="50"/><line x1="48" y1="60" x2="62" y2="60"/></g>
-<circle cx="67" cy="40" r="3.2" fill="#e07a2f"/><circle cx="63" cy="50" r="3.2" fill="#0f8b8d"/><circle cx="70" cy="50" r="3.2" fill="#0f8b8d"/><circle cx="69" cy="60" r="3.2" fill="#2a9d6f"/>
-</svg>
