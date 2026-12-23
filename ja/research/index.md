@@ -1,9 +1,9 @@
 ---
-title: 研究
+title: 研究内容
 tooltip: 研究テーマとプロジェクト
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}研究 {#research}
+# {% include icon.html icon="fa-solid fa-microscope" %}研究内容 {#research}
 
 ナム研究室では、コンピュータビジョン、深層学習、大規模言語モデルなどのAI・データサイエンスの手法を研究開発し、実世界のさまざまな課題に応用しています。特に力を入れているのは、**文書解析**、**観光のためのAI**、**教育のためのAI**の3つのテーマです。いずれのテーマにも、「AIは実世界の複雑なデータをどのように読み、理解し、活用できるか」という共通の問いがあります。
 
