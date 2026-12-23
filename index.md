@@ -120,7 +120,7 @@ He received his Ph.D. from TUAT in 2021 under the supervision of Prof. Masaki Na
 ## Join Us
 
 We welcome motivated students and researchers who are interested in AI, data science,
-and their applications to tourism and document understanding.
+and their applications to tourism, education, and document analysis.
 If you are considering joining NamLab, please contact us by email in advance.
 
 {%
