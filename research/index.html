@@ -50,17 +50,17 @@
 <link rel="icon" href="/namlab-website/images/icon.png">
 
 <meta name="title" content="Research">
-<meta name="description" content="An engaging 1-3 sentence description of your lab.">
+<meta name="description" content="NamLab (Applied Data Science &amp; AI Lab) at Tokyo Metropolitan University develops AI and data science methods for document analysis, tourism, and education.">
 
 <meta property="og:title" content="Research">
 <meta property="og:site_title" content="NamLab - Applied Data Science &amp; AI Lab">
-<meta property="og:description" content="An engaging 1-3 sentence description of your lab.">
+<meta property="og:description" content="NamLab (Applied Data Science &amp; AI Lab) at Tokyo Metropolitan University develops AI and data science methods for document analysis, tourism, and education.">
 <meta property="og:url" content="https://namlab-ai.github.io/namlab-website">
 <meta property="og:image" content="/namlab-website/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="Research">
-<meta property="twitter:description" content="An engaging 1-3 sentence description of your lab.">
+<meta property="twitter:description" content="NamLab (Applied Data Science &amp; AI Lab) at Tokyo Metropolitan University develops AI and data science methods for document analysis, tourism, and education.">
 <meta property="twitter:url" content="https://namlab-ai.github.io/namlab-website">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/namlab-website/images/share.jpg">
@@ -76,7 +76,7 @@
       "@type": "WebSite",
     
     "name": "Research",
-    "description": "An engaging 1-3 sentence description of your lab.",
+    "description": "NamLab (Applied Data Science &amp; AI Lab) at Tokyo Metropolitan University develops AI and data science methods for document analysis, tourism, and education.",
     "headline": "Research",
     "publisher": {
       "@type": "Organization",
@@ -564,29 +564,29 @@ and <strong>answer questions</strong> about them.</p>
 </figure>
 
 <p><strong>Handwritten and historical text recognition.</strong>
-Our models read whole handwritten text lines, especially in Japanese, without first cutting them into characters,
+Our models read whole handwritten text lines, especially in Japanese, without explicit character segmentation,
 using convolutional recurrent networks, attention, and self-attention
 (<a href="https://doi.org/10.1109/ICDAR.2017.357">ICDAR 2017</a>, <a href="https://doi.org/10.1109/ICFHR-2018.2018.00022">ICFHR 2018</a>,
 <a href="https://doi.org/10.1109/ICFHR2020.2020.00039">ICFHR 2020</a>, <a href="https://doi.org/10.1007/978-3-030-86549-8_13">ICDAR 2021</a>).
-We apply the same ideas to historical documents: deformed <em>kuzushiji</em> kana in Japanese classical books
+We apply the same ideas to deformed kana in <em>kuzushiji</em> (cursive script) in Japanese historical documents
 (<a href="https://doi.org/10.1587/transinf.2018EDP7361">IEICE Trans. 2019</a>, <a href="https://doi.org/10.1109/ICDAR.2019.00106">ICDAR 2019</a>,
 <a href="https://doi.org/10.1016/j.patrec.2020.05.026">Pattern Recognition Letters 2020</a>),
-and character-level annotation of historical Vietnamese Nom documents
+and to character-level annotation of historical Vietnamese Nom documents
 (<a href="https://doi.org/10.1007/978-3-032-36039-7_28">ICDAR 2026</a>).</p>
 
 <p><strong>Table recognition.</strong>
 Tables pack a lot of information into a small space, but their structure is hard for machines to recover.
-We developed end-to-end and multi-task models that predict the table structure and the content of every cell together
+We developed end-to-end models, including multi-task and weakly supervised ones, that predict the table structure and the content of every cell together
 (<a href="https://doi.org/10.5220/0011685000003417">VISIGRAPP 2023</a>, <a href="https://doi.org/10.5220/0011682600003411">ICPRAM 2023</a>,
 <a href="https://doi.org/10.1007/978-3-031-41679-8_2">ICDAR 2023</a>),
 and a benchmark dataset with a local-global hybrid model for tables in many languages
 (<a href="https://doi.org/10.1007/978-3-032-36023-6_36">ICDAR 2026</a>).</p>
 
-<p><strong>Question answering on documents.</strong>
+<p><strong>Document question answering.</strong>
 Once a table is recognized, users can ask questions about it in natural language.
 Our work covers question answering on business document images
 (<a href="https://doi.org/10.48550/arXiv.2303.14935">TabIQA</a>, <a href="https://doi.org/10.1109/WACV61041.2025.00857">WACV 2025</a>),
-reading maps and charts (<a href="https://doi.org/10.48550/arXiv.2611.38849">TerraArt</a>),
+understanding maps and charts (<a href="https://doi.org/10.48550/arXiv.2611.38849">TerraArt</a>),
 and two NTCIR-19 shared tasks: cross-modal scientific claim verification
 (<a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/09-NTCIR19-SCICLAIMEVAL-KawakatsuT.pdf">NTCIR-19 SciClaimEval</a>)
 and agricultural table information extraction
@@ -607,10 +607,10 @@ and agricultural table information extraction
 <h2 id="ai-for-tourism">
 <i class="icon fa-solid fa-map-location-dot"></i>AI for Tourism</h2>
 
-<p>We treat tourism as a phenomenon that can be understood through data.
-Tourism produces large amounts of data: people flows, accommodation records, social media posts, and photos.
+<p>We study tourism through data.
+Tourism produces large amounts of data: visitor flows, accommodation records, social media posts, and photos.
 We analyze these data with data science and AI, and study ways to improve tourism,
-for example by easing congestion and by giving each traveler suggestions that fit them.</p>
+for example by easing congestion and offering personalized suggestions to each traveler.</p>
 
 <figure class="figure">
   <a class="figure-image" aria-label="AI for Tourism: four types of tourism data and our four approaches.">
@@ -631,13 +631,13 @@ for example by easing congestion and by giving each traveler suggestions that fi
 
 <ul>
   <li>
-<strong>Tourism demand forecasting:</strong> AI predicts <em>when, where, and how many</em> tourists will come,
+<strong>Tourism demand forecasting:</strong> predicting <em>when, where, and how many</em> tourists will visit,
 using past visitor numbers, weather, holidays, and social media trends.
 The forecasts help prepare staff and services, arrange accommodation and transport, and set prices.</li>
   <li>
-<strong>Tourism image and document analysis:</strong> AI “looks at” photos and documents and reads their content automatically.
+<strong>Tourism image and document analysis:</strong> automatically recognizing and analyzing the content of photos and documents.
 Examples include finding popular spots and scenic appeal in tourism photos on social media,
-and translating old maps and historical documents of temples and museums into modern language.</li>
+and translating historical documents and old maps held by temples and museums into modern Japanese.</li>
   <li>
 <strong>Recommendation and personalization:</strong> suggesting destinations, hotels, and tour routes that suit each traveler,
 like the “recommended for you” feature of Netflix or Amazon, but for tourism.
@@ -661,7 +661,7 @@ The data used include user preferences, travel history, and features of destinat
 
 <p>Scoring handwritten answers takes teachers a great deal of time.
 We develop AI that <strong>recognizes</strong> students’ handwritten answers and <strong>supports scoring</strong>,
-from very short answers to descriptive answers, math expressions, and geometric constructions,
+from very short answers to descriptive answers, mathematical expressions, and geometric constructions,
 so that teachers can spend more time on teaching.</p>
 
 <figure class="figure">
@@ -681,21 +681,21 @@ so that teachers can spend more time on teaching.</p>
 
 <ul>
   <li>
-<strong>Scoring by answer similarity.</strong> Instead of reading every answer one by one, our models measure how similar
-each answer is to model answers.
+<strong>Scoring by answer similarity.</strong> Our models score each answer by its similarity to the correct answers.
+For very short answers, they compare the handwriting images directly, without a handwriting recognizer.
 This works even with few or no labeled examples: Siamese networks for few-shot scoring
 (<a href="https://doi.org/10.5220/0014630200004067">ICPRAM 2026</a>) and contrastive networks for zero-shot scoring
 (<a href="https://doi.org/10.1007/978-3-032-29760-0_15">AIED 2026</a>) of very short handwritten answers,
 and content-based similarity for descriptive answers (<a href="https://doi.org/10.1007/978-3-031-70536-6_16">ICDAR 2024</a>).</li>
   <li>
-<strong>Real classroom data.</strong> We run scoring experiments on real handwritten answers
+<strong>Evaluation on real student answers.</strong> We run scoring experiments on real handwritten answers
 (<a href="https://doi.org/10.1007/978-3-031-70442-0_1">DAS 2024</a>), study answers from Japanese elementary and junior high schools
-(<a href="https://doi.org/10.1007/978-3-032-04627-7_16">ICDAR 2025</a>), and score answers written with an electronic drawing compass for geometric construction problems
+(<a href="https://doi.org/10.1007/978-3-032-04627-7_16">ICDAR 2025</a>), and score geometric construction answers drawn with an electronic drawing compass
 (<a href="https://doi.org/10.1007/978-3-032-36039-7_39">ICDAR 2026</a>).</li>
   <li>
 <strong>From research to systems.</strong> The methods are combined into an automatic scoring system for digitized
 handwritten answers (<a href="https://doi.org/10.1109/ACCESS.2026.3663589">IEEE Access 2026</a>),
-and related techniques are filed as Japanese patents.</li>
+and related patent applications have been filed in Japan.</li>
 </ul>
   </section>
 
