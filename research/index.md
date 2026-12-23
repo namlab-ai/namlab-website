@@ -31,10 +31,10 @@ Our models read whole handwritten text lines, especially in Japanese, without ex
 using convolutional recurrent networks, attention, and self-attention
 ([ICDAR 2017](https://doi.org/10.1109/ICDAR.2017.357), [ICFHR 2018](https://doi.org/10.1109/ICFHR-2018.2018.00022),
 [ICFHR 2020](https://doi.org/10.1109/ICFHR2020.2020.00039), [ICDAR 2021](https://doi.org/10.1007/978-3-030-86549-8_13)).
-We apply the same ideas to historical documents: deformed kana in *kuzushiji* (cursive script) in Japanese historical documents
+We apply the same ideas to deformed kana in *kuzushiji* (cursive script) in Japanese historical documents
 ([IEICE Trans. 2019](https://doi.org/10.1587/transinf.2018EDP7361), [ICDAR 2019](https://doi.org/10.1109/ICDAR.2019.00106),
 [Pattern Recognition Letters 2020](https://doi.org/10.1016/j.patrec.2020.05.026)),
-and character-level annotation of historical Vietnamese Nom documents
+and to character-level annotation of historical Vietnamese Nom documents
 ([ICDAR 2026](https://doi.org/10.1007/978-3-032-36039-7_28)).
 
 **Table recognition.**
