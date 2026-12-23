@@ -16,7 +16,7 @@ tooltip: メール、住所、アクセス
 {%
   include button.html
   type="phone"
-  text="042-677-1111"
+  text="042-677-1111（代表）内線4442"
   link="+81-42-677-1111"
 %}
 {%
