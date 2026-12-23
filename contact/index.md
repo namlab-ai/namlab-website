@@ -18,7 +18,7 @@ We welcome inquiries from prospective students, collaborators, and industry part
 {%
   include button.html
   type="phone"
-  text="042-677-1111"
+  text="042-677-1111 (ext. 4442)"
   link="+81-42-677-1111"
 %}
 {%
