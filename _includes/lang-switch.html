@@ -2,12 +2,12 @@
 <div class="lang-switch" role="group" aria-label="{{ t.switch_label }}">
   <a
     href="{{ en_url | relative_url | uri_escape }}"
-    lang="en" hreflang="en" aria-label="English"
+    lang="en" hreflang="en" aria-label="EN: English"
     {% if page.lang != "ja" %}aria-current="true"{% endif %}
   >EN</a>
   <a
     href="{{ ja_url | relative_url | uri_escape }}"
-    lang="ja" hreflang="ja" aria-label="日本語"
+    lang="ja" hreflang="ja" aria-label="JA: 日本語"
     {% if page.lang == "ja" %}aria-current="true"{% endif %}
-  >日本語</a>
+  >JA</a>
 </div>
