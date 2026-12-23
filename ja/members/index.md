@@ -21,5 +21,5 @@ tooltip: 研究室のメンバーと共同研究者
 - [川勝 孝也](https://scholar.google.com/citations?user=baM3WmwAAAAJ&hl=ja)：株式会社Preferred Networks 研究員
 - [グエン トゥアン クーン（Cuong Tuan Nguyen）](https://scholar.google.com/citations?user=Kx5aOYkAAAAJ&hl=ja)：ベトナム・ドイツ大学 講師
 - [グエン トゥアン フーン（Hung Tuan Nguyen）](https://scholar.google.com/citations?user=kSyqDBAAAAAJ&hl=ja)：東京農工大学 特任助教
-- [トルン タン ギア（Nghĩa Trương Thanh）](https://scholar.google.com/citations?user=pzpt9sYAAAAJ&hl=ja)：東京農工大学 特任助教
+- [トルン タン ギア（Thanh-Nghia Truong）](https://scholar.google.com/citations?user=pzpt9sYAAAAJ&hl=ja)：東京農工大学 特任助教
 - [Thao Do](https://scholar.google.com/citations?user=_KJqjjYAAAAJ&hl=ja)：韓国科学技術院（KAIST） 研究員
