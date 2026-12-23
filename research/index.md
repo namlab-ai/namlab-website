@@ -27,11 +27,11 @@ and **answer questions** about them.
 {% include figure.html image="images/research/document-analysis.svg" caption="Document analysis pipeline: from a document image to recognized, structured content, and then to question answering." width="100%" %}
 
 **Handwritten and historical text recognition.**
-Our models read whole handwritten text lines, especially in Japanese, without first cutting them into characters,
+Our models read whole handwritten text lines, especially in Japanese, without explicit character segmentation,
 using convolutional recurrent networks, attention, and self-attention
 ([ICDAR 2017](https://doi.org/10.1109/ICDAR.2017.357), [ICFHR 2018](https://doi.org/10.1109/ICFHR-2018.2018.00022),
 [ICFHR 2020](https://doi.org/10.1109/ICFHR2020.2020.00039), [ICDAR 2021](https://doi.org/10.1007/978-3-030-86549-8_13)).
-We apply the same ideas to historical documents: deformed *kuzushiji* kana in Japanese classical books
+We apply the same ideas to historical documents: deformed kana in *kuzushiji* (cursive script) in Japanese historical documents
 ([IEICE Trans. 2019](https://doi.org/10.1587/transinf.2018EDP7361), [ICDAR 2019](https://doi.org/10.1109/ICDAR.2019.00106),
 [Pattern Recognition Letters 2020](https://doi.org/10.1016/j.patrec.2020.05.026)),
 and character-level annotation of historical Vietnamese Nom documents
@@ -39,17 +39,17 @@ and character-level annotation of historical Vietnamese Nom documents
 
 **Table recognition.**
 Tables pack a lot of information into a small space, but their structure is hard for machines to recover.
-We developed end-to-end and multi-task models that predict the table structure and the content of every cell together
+We developed end-to-end models, including multi-task and weakly supervised ones, that predict the table structure and the content of every cell together
 ([VISIGRAPP 2023](https://doi.org/10.5220/0011685000003417), [ICPRAM 2023](https://doi.org/10.5220/0011682600003411),
 [ICDAR 2023](https://doi.org/10.1007/978-3-031-41679-8_2)),
 and a benchmark dataset with a local-global hybrid model for tables in many languages
 ([ICDAR 2026](https://doi.org/10.1007/978-3-032-36023-6_36)).
 
-**Question answering on documents.**
+**Document question answering.**
 Once a table is recognized, users can ask questions about it in natural language.
 Our work covers question answering on business document images
 ([TabIQA](https://doi.org/10.48550/arXiv.2303.14935), [WACV 2025](https://doi.org/10.1109/WACV61041.2025.00857)),
-reading maps and charts ([TerraArt](https://doi.org/10.48550/arXiv.2611.38849)),
+understanding maps and charts ([TerraArt](https://doi.org/10.48550/arXiv.2611.38849)),
 and two NTCIR-19 shared tasks: cross-modal scientific claim verification
 ([NTCIR-19 SciClaimEval](https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/09-NTCIR19-SCICLAIMEVAL-KawakatsuT.pdf))
 and agricultural table information extraction
@@ -59,21 +59,21 @@ and agricultural table information extraction
 
 ## {% include icon.html icon="fa-solid fa-map-location-dot" %}AI for Tourism
 
-We treat tourism as a phenomenon that can be understood through data.
-Tourism produces large amounts of data: people flows, accommodation records, social media posts, and photos.
+We study tourism through data.
+Tourism produces large amounts of data: visitor flows, accommodation records, social media posts, and photos.
 We analyze these data with data science and AI, and study ways to improve tourism,
-for example by easing congestion and by giving each traveler suggestions that fit them.
+for example by easing congestion and offering personalized suggestions to each traveler.
 
 {% include figure.html image="images/research/tourism.svg" caption="AI for Tourism: four types of tourism data and our four approaches." width="100%" %}
 
 **Example research topics**
 
-- **Tourism demand forecasting:** AI predicts *when, where, and how many* tourists will come,
+- **Tourism demand forecasting:** predicting *when, where, and how many* tourists will visit,
   using past visitor numbers, weather, holidays, and social media trends.
   The forecasts help prepare staff and services, arrange accommodation and transport, and set prices.
-- **Tourism image and document analysis:** AI "looks at" photos and documents and reads their content automatically.
+- **Tourism image and document analysis:** automatically recognizing and analyzing the content of photos and documents.
   Examples include finding popular spots and scenic appeal in tourism photos on social media,
-  and translating old maps and historical documents of temples and museums into modern language.
+  and translating historical documents and old maps held by temples and museums into modern Japanese.
 - **Recommendation and personalization:** suggesting destinations, hotels, and tour routes that suit each traveler,
   like the "recommended for you" feature of Netflix or Amazon, but for tourism.
   The data used include user preferences, travel history, and features of destinations.
@@ -84,24 +84,24 @@ for example by easing congestion and by giving each traveler suggestions that fi
 
 Scoring handwritten answers takes teachers a great deal of time.
 We develop AI that **recognizes** students' handwritten answers and **supports scoring**,
-from very short answers to descriptive answers, math expressions, and geometric constructions,
+from very short answers to descriptive answers, mathematical expressions, and geometric constructions,
 so that teachers can spend more time on teaching.
 
 {% include figure.html image="images/research/education.svg" caption="Automatic scoring pipeline: students write, AI recognizes and compares the answers, and teachers review the suggested scores." width="100%" %}
 
-- **Scoring by answer similarity.** Instead of reading every answer one by one, our models measure how similar
-  each answer is to model answers.
+- **Scoring by answer similarity.** Our models score each answer by its similarity to the correct answers.
+  For very short answers, they compare the handwriting images directly, without a handwriting recognizer.
   This works even with few or no labeled examples: Siamese networks for few-shot scoring
   ([ICPRAM 2026](https://doi.org/10.5220/0014630200004067)) and contrastive networks for zero-shot scoring
   ([AIED 2026](https://doi.org/10.1007/978-3-032-29760-0_15)) of very short handwritten answers,
   and content-based similarity for descriptive answers ([ICDAR 2024](https://doi.org/10.1007/978-3-031-70536-6_16)).
-- **Real classroom data.** We run scoring experiments on real handwritten answers
+- **Evaluation on real student answers.** We run scoring experiments on real handwritten answers
   ([DAS 2024](https://doi.org/10.1007/978-3-031-70442-0_1)), study answers from Japanese elementary and junior high schools
-  ([ICDAR 2025](https://doi.org/10.1007/978-3-032-04627-7_16)), and score answers written with an electronic drawing compass for geometric construction problems
+  ([ICDAR 2025](https://doi.org/10.1007/978-3-032-04627-7_16)), and score geometric construction answers drawn with an electronic drawing compass
   ([ICDAR 2026](https://doi.org/10.1007/978-3-032-36039-7_39)).
 - **From research to systems.** The methods are combined into an automatic scoring system for digitized
   handwritten answers ([IEEE Access 2026](https://doi.org/10.1109/ACCESS.2026.3663589)),
-  and related techniques are filed as Japanese patents.
+  and related patent applications have been filed in Japan.
 
 {% include section.html %}
 

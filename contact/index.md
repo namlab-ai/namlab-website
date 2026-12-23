@@ -18,7 +18,7 @@ We welcome inquiries from prospective students, collaborators, and industry part
 {%
   include button.html
   type="phone"
-  text="042-677-1111 (ext. 4442)"
+  text="+81-42-677-1111 (ext. 4442)"
   link="+81-42-677-1111"
 %}
 {%
@@ -31,9 +31,10 @@ We welcome inquiries from prospective students, collaborators, and industry part
 
 {% include section.html %}
 
-## Access
-- Building 9, Room 432
-- 10 min walk from Minami-Osawa Station (Keio Sagamihara Line)
+## Location {#access}
+
+- Building 9, Room 432, Minami-Osawa Campus
+- 10-minute walk from Minami-Osawa Station (Keio Sagamihara Line)
 - Please contact us by email at least one day in advance before visiting.
 
 <div class="map-embed">

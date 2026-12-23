@@ -1,7 +1,7 @@
 # site properties and page defaults
 title: NamLab - Applied Data Science & AI Lab
 subtitle: 
-description: An engaging 1-3 sentence description of your lab.
+description: NamLab (Applied Data Science & AI Lab) at Tokyo Metropolitan University develops AI and data science methods for document analysis, tourism, and education.
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
