@@ -1,3 +1,7 @@
-<!--
-  put your analytics (e.g. Google Analytics) tracking code here
--->
+{% comment %}
+  visitor statistics: https://namlab.goatcounter.com
+  not loaded on pull request previews
+{% endcomment %}
+{% unless site.baseurl contains "/preview/" %}
+<script data-goatcounter="https://namlab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endunless %}
