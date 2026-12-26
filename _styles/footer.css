@@ -35,8 +35,11 @@ footer .icon {
 }
 
 .footer-logo img {
+  box-sizing: content-box;
   height: 60px;
   width: auto;
+  padding: 0 12px;
+  background: #ffffff;
   transition: opacity var(--transition);
 }
 
