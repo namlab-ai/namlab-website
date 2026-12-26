@@ -38,8 +38,12 @@ footer .icon {
 }
 
 .footer-logo img {
+  box-sizing: content-box;
   height: 60px;
   width: auto;
+  // extra white space left and right of the logo
+  padding: 0 12px;
+  background: #ffffff;
   transition: opacity var(--transition);
 }
 
