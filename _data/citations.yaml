@@ -64,15 +64,21 @@
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.48550/ARXIV.2611.38849
-  title: 'TerraArt: Reading without Binding in Map and Chart Understanding'
-  authors:
-  - Takaya Kawakatsu
-  - Nam Tuan Ly
-  - Atsuhiro Takasu
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcxbpk
+- title: 'TakasuLab at the NTCIR-19 DAGRI Task: Hybrid OCR and Rule-Based Post-Correction
+    for Agricultural Table Information Extraction'
+  publisher: Proceedings of the 19th NTCIR Conference on Evaluation of Information
+    Access Technologies
+  date: '2026-12-26'
+  link: https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/10-NTCIR19-DAGRI-KawakatsuT.pdf
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- title: 'TakasuLab at the NTCIR-19 SciClaimEval Task: Plugin Pipelines with Deterministic
+    Evidence Checks for Cross-Modal Claim Verification'
+  publisher: Proceedings of the 19th NTCIR Conference on Evaluation of Information
+    Access Technologies
+  date: '2026-12-26'
+  link: https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/09-NTCIR19-SCICLAIMEVAL-KawakatsuT.pdf
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
@@ -90,7 +96,22 @@
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1109/access.2026.3663589
+- id: doi:10.1007/978-3-032-04627-7_16
+  title: 'Automated Recognition and Scoring of Handwritten Short Answer: Insights
+    from Japanese Elementary and Junior High Schools'
+  authors:
+  - Hung Tuan Nguyen
+  - Thanh-Nghia Truong
+  - Nam Tuan Ly
+  - Masaki Nakagawa
+  - Toshihiko Horie
+  publisher: Lecture Notes in Computer Science
+  date: '2025-09-16'
+  link: https://doi.org/hcxbpp
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1109/ACCESS.2026.3663589
   title: Automatic Scoring System for Digitized Handwritten Answers
   authors:
   - Tomo Asakura
@@ -111,22 +132,19 @@
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1007/978-3-032-04627-7_16
-  title: 'Automated Recognition and Scoring of Handwritten Short Answer: Insights
-    from Japanese Elementary and Junior High Schools'
+- id: doi:10.48550/arXiv.2611.38849
+  title: 'TerraArt: Reading without Binding in Map and Chart Understanding'
   authors:
-  - Hung Tuan Nguyen
-  - Thanh-Nghia Truong
+  - Takaya Kawakatsu
   - Nam Tuan Ly
-  - Masaki Nakagawa
-  - Toshihiko Horie
-  publisher: Lecture Notes in Computer Science
-  date: '2025-09-16'
-  link: https://doi.org/hcxbpp
+  - Atsuhiro Takasu
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcxbpk
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1109/wacv61041.2025.00857
+- id: doi:10.1109/WACV61041.2025.00857
   title: 'TRH2TQA: Table Recognition with Hierarchical Relationships to Table Question-Answering
     on Business Table Images'
   authors:
@@ -136,18 +154,6 @@
   publisher: 2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
   date: '2025-02-26'
   link: https://doi.org/hcxbpq
-  orcid: 0000-0002-0856-3196
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.2139/ssrn.4826329
-  title: Local Attention-Based Multitask Learning Network for Table Image Recognition
-  authors:
-  - Nam  Tuan Ly
-  - Atsuhiro Takasu
-  - Masaki Nakagawa
-  publisher: Elsevier BV
-  date: '2024-01-01'
-  link: https://doi.org/hcxbpr
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
@@ -163,6 +169,18 @@
   publisher: Lecture Notes in Computer Science
   date: '2024-01-01'
   link: https://doi.org/g8zvbn
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2139/ssrn.4826329
+  title: Local Attention-Based Multitask Learning Network for Table Image Recognition
+  authors:
+  - Nam  Tuan Ly
+  - Atsuhiro Takasu
+  - Masaki Nakagawa
+  publisher: Elsevier BV
+  date: '2024-01-01'
+  link: https://doi.org/hcxbpr
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
@@ -184,19 +202,6 @@
   publisher: Lecture Notes in Computer Science
   date: '2024-01-01'
   link: https://doi.org/g8zt8d
-  orcid: 0000-0002-0856-3196
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.48550/ARXIV.2303.14935
-  title: 'TabIQA: Table Questions Answering on Business Document Images'
-  authors:
-  - Phuc Nguyen
-  - Nam Tuan Ly
-  - Hideaki Takeda
-  - Atsuhiro Takasu
-  publisher: arXiv
-  date: '2023-01-01'
-  link: https://doi.org/hcxbps
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
@@ -237,6 +242,52 @@
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.48550/arXiv.2303.08648
+  title: An End-to-End Multi-Task Learning Model for Image-based Table Recognition
+  authors:
+  - Nam Tuan Ly
+  - Atsuhiro Takasu
+  publisher: arXiv
+  date: '2023-01-01'
+  link: https://doi.org/hczwpw
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: issn:16130073
+  title: Making sure you're not a bot!
+  authors: []
+  publisher: ''
+  date: ''
+  link: https://portal.issn.org/resource/ISSN/16130073
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.48550/arXiv.2303.07641
+  title: Rethinking Image-based Table Recognition Using Weakly Supervised Methods
+  authors:
+  - Nam Tuan Ly
+  - Atsuhiro Takasu
+  - Phuc Nguyen
+  - Hideaki Takeda
+  publisher: arXiv
+  date: '2023-01-01'
+  link: https://doi.org/hczwpx
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.48550/arXiv.2303.14935
+  title: 'TabIQA: Table Questions Answering on Business Document Images'
+  authors:
+  - Phuc Nguyen
+  - Nam Tuan Ly
+  - Hideaki Takeda
+  - Atsuhiro Takasu
+  publisher: arXiv
+  date: '2023-01-01'
+  link: https://doi.org/hcxbps
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1007/978-3-031-02444-3_27
   title: A Self-attention Based Model for Offline Handwritten Text Recognition
   authors:
@@ -273,6 +324,20 @@
   publisher: Lecture Notes in Computer Science
   date: '2021-01-01'
   link: https://doi.org/hcxbpz
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.48550/arxiv.2106.14459
+  title: Recurrent neural network transducer for Japanese and Chinese offline handwritten
+    text recognition
+  authors:
+  - Trung Tan Ngo
+  - Hung Tuan Nguyen
+  - Nam Tuan Ly
+  - Masaki Nakagawa
+  publisher: arXiv
+  date: '2021-01-01'
+  link: https://doi.org/hczwpz
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
@@ -359,21 +424,6 @@
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1109/ICDAR.2017.357
-  title: Deep Convolutional Recurrent Network for Segmentation-Free Offline Handwritten
-    Japanese Text Recognition
-  authors:
-  - Nam-Tuan Ly
-  - Cuong-Tuan Nguyen
-  - Kha-Cong Nguyen
-  - Masaki Nakagawa
-  publisher: 2017 14th IAPR International Conference on Document Analysis and Recognition
-    (ICDAR)
-  date: '2017-11-01'
-  link: https://doi.org/hcxbp7
-  orcid: 0000-0002-0856-3196
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1109/ICFHR-2018.2018.00022
   title: Training an End-to-End Model for Offline Handwritten Japanese Text Recognition
     by Generated Synthetic Patterns
@@ -400,6 +450,21 @@
     Imaging and Processing
   date: '2017-11-10'
   link: https://doi.org/hcxbp9
+  orcid: 0000-0002-0856-3196
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1109/ICDAR.2017.357
+  title: Deep Convolutional Recurrent Network for Segmentation-Free Offline Handwritten
+    Japanese Text Recognition
+  authors:
+  - Nam-Tuan Ly
+  - Cuong-Tuan Nguyen
+  - Kha-Cong Nguyen
+  - Masaki Nakagawa
+  publisher: 2017 14th IAPR International Conference on Document Analysis and Recognition
+    (ICDAR)
+  date: '2017-11-01'
+  link: https://doi.org/hcxbp7
   orcid: 0000-0002-0856-3196
   plugin: orcid.py
   file: orcid.yaml
