@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NamLab</title>
+    <script>
+      // any other old address: same path on the new site
+      location.replace(
+        "https://namlab-ai.github.io" +
+          location.pathname.replace(/^\/namlab-website/, "") +
+          location.search +
+          location.hash
+      );
+    </script>
+  </head>
+  <body>
+    <p>This site has moved to <a href="https://namlab-ai.github.io/">https://namlab-ai.github.io/</a></p>
+  </body>
+</html>
